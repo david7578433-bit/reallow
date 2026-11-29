@@ -1,111 +1,111 @@
 {
- "run_at": "2026-11-29T15:53:47.053Z",
+ "run_at": "2026-11-29T22:53:14.914Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2026-11-29T13:35:07.928Z",
+  "updated": "2026-11-29T22:51:26.446Z",
   "stores_ok": 22,
   "stores_total": 23,
-  "items": 118918,
-  "rows": 268673,
-  "multi_store_items": 40259,
+  "items": 119052,
+  "rows": 269235,
+  "multi_store_items": 40318,
   "reused_stores": 1,
-  "name_matched_offers": 8133,
+  "name_matched_offers": 8111,
   "merge_only": false,
   "stores": [
    {
     "name": "Landau's Supermarket",
     "city": "Monroe / Kiryas Joel",
     "status": "ok",
-    "count": 10957,
-    "checked": "2026-11-29T13:25:50.280Z",
+    "count": 11028,
+    "checked": "2026-11-29T22:43:12.051Z",
     "stale": false
    },
    {
     "name": "Rockland Kosher",
     "city": "Monsey",
     "status": "ok",
-    "count": 32691,
-    "checked": "2026-11-29T13:35:07.057Z",
+    "count": 32642,
+    "checked": "2026-11-29T22:51:25.597Z",
     "stale": false
    },
    {
     "name": "Breadberry",
     "city": "Boro Park",
     "status": "ok",
-    "count": 18834,
-    "checked": "2026-11-29T13:31:15.203Z",
+    "count": 18870,
+    "checked": "2026-11-29T22:48:24.096Z",
     "stale": false
    },
    {
     "name": "Mega 53",
     "city": "Boro Park",
     "status": "ok",
-    "count": 10893,
-    "checked": "2026-11-29T13:25:46.551Z",
+    "count": 10928,
+    "checked": "2026-11-29T22:44:02.827Z",
     "stale": false
    },
    {
     "name": "Mountain Fruit",
     "city": "Flatbush",
     "status": "ok",
-    "count": 8434,
-    "checked": "2026-11-29T13:25:10.890Z",
+    "count": 8485,
+    "checked": "2026-11-29T22:42:25.532Z",
     "stale": false
    },
    {
     "name": "Empire Kosher",
     "city": "Crown Heights",
     "status": "ok",
-    "count": 9911,
-    "checked": "2026-11-29T13:25:18.109Z",
+    "count": 9946,
+    "checked": "2026-11-29T22:42:27.973Z",
     "stale": false
    },
    {
     "name": "The Market Place (KosherFamily)",
     "city": "Crown Heights",
     "status": "ok",
-    "count": 11599,
-    "checked": "2026-11-29T13:26:04.423Z",
+    "count": 11577,
+    "checked": "2026-11-29T22:43:34.233Z",
     "stale": false
    },
    {
     "name": "Koshertown",
     "city": "Crown Heights",
     "status": "ok",
-    "count": 6421,
-    "checked": "2026-11-29T13:24:31.946Z",
+    "count": 6448,
+    "checked": "2026-11-29T22:41:41.119Z",
     "stale": false
    },
    {
     "name": "House of Glatt",
     "city": "Crown Heights",
     "status": "ok",
-    "count": 739,
-    "checked": "2026-11-29T13:23:19.197Z",
+    "count": 743,
+    "checked": "2026-11-29T22:40:29.842Z",
     "stale": false
    },
    {
     "name": "Seasons Lakewood",
     "city": "Lakewood",
     "status": "ok",
-    "count": 10958,
-    "checked": "2026-11-29T13:26:24.124Z",
+    "count": 10997,
+    "checked": "2026-11-29T22:43:23.926Z",
     "stale": false
    },
    {
     "name": "Nutmeg Kosher Market",
     "city": "Lakewood",
     "status": "ok",
-    "count": 10227,
-    "checked": "2026-11-29T13:25:18.549Z",
+    "count": 10458,
+    "checked": "2026-11-29T22:42:35.987Z",
     "stale": false
    },
    {
     "name": "Seasons Lawrence",
     "city": "Five Towns",
     "status": "ok",
-    "count": 8936,
-    "checked": "2026-11-29T13:28:41.583Z",
+    "count": 8974,
+    "checked": "2026-11-29T22:45:45.758Z",
     "stale": false
    },
    {
@@ -168,8 +168,8 @@
     "name": "Rosemary Kosher Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 12947,
-    "checked": "2026-11-29T13:26:04.216Z",
+    "count": 12974,
+    "checked": "2026-11-29T22:43:13.216Z",
     "stale": false
    },
    {
@@ -184,8 +184,8 @@
     "name": "Chestnut Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 8533,
-    "checked": "2026-11-29T13:27:09.805Z",
+    "count": 8576,
+    "checked": "2026-11-29T22:43:22.382Z",
     "stale": false
    },
    {
@@ -199,39 +199,39 @@
   ]
  },
  "deals": {
-  "updated": "2026-11-29T13:35:08.270Z",
+  "updated": "2026-11-29T22:51:26.869Z",
   "verified": 0,
-  "feed": 502,
+  "feed": 482,
   "sources": [
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=time",
     "ok": true,
-    "kept": 24
+    "kept": 27
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=hotness",
     "ok": true,
-    "kept": 18
+    "kept": 16
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
     "ok": true,
-    "kept": 23
+    "kept": 34
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c39/Computers/?rss=1",
     "ok": true,
-    "kept": 19
+    "kept": 24
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
     "ok": true,
-    "kept": 23
+    "kept": 36
    },
    {
     "src": "DealNews",
@@ -249,13 +249,13 @@
     "src": "DealNews",
     "url": "https://www.dealnews.com/c220/Toys/?rss=1",
     "ok": true,
-    "kept": 7
+    "kept": 6
    },
    {
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 402
+    "kept": 344
    }
   ]
  },
