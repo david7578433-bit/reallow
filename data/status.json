@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-28T21:54:50.752Z",
+ "run_at": "2026-11-29T01:28:13.249Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2026-11-28T17:04:04.377Z",
-  "stores_ok": 22,
+  "updated": "2026-11-29T01:26:29.104Z",
+  "stores_ok": 21,
   "stores_total": 23,
-  "items": 119207,
-  "rows": 269549,
-  "multi_store_items": 40372,
-  "reused_stores": 1,
-  "name_matched_offers": 8143,
+  "items": 119078,
+  "rows": 269544,
+  "multi_store_items": 40237,
+  "reused_stores": 2,
+  "name_matched_offers": 8915,
   "merge_only": false,
   "stores": [
    {
@@ -17,7 +17,7 @@
     "city": "Monroe / Kiryas Joel",
     "status": "ok",
     "count": 11186,
-    "checked": "2026-11-28T16:55:55.332Z",
+    "checked": "2026-11-29T01:17:23.004Z",
     "stale": false
    },
    {
@@ -25,23 +25,23 @@
     "city": "Monsey",
     "status": "ok",
     "count": 32689,
-    "checked": "2026-11-28T17:04:03.087Z",
+    "checked": "2026-11-29T01:26:28.227Z",
     "stale": false
    },
    {
     "name": "Breadberry",
     "city": "Boro Park",
-    "status": "ok",
-    "count": 18859,
+    "status": "error",
+    "count": 18853,
     "checked": "2026-11-28T17:00:30.989Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "Mega 53",
     "city": "Boro Park",
     "status": "ok",
-    "count": 11091,
-    "checked": "2026-11-28T16:55:39.564Z",
+    "count": 11093,
+    "checked": "2026-11-29T01:19:04.654Z",
     "stale": false
    },
    {
@@ -49,7 +49,7 @@
     "city": "Flatbush",
     "status": "ok",
     "count": 8482,
-    "checked": "2026-11-28T16:54:57.008Z",
+    "checked": "2026-11-29T01:17:15.815Z",
     "stale": false
    },
    {
@@ -57,7 +57,7 @@
     "city": "Crown Heights",
     "status": "ok",
     "count": 9967,
-    "checked": "2026-11-28T16:55:10.218Z",
+    "checked": "2026-11-29T01:17:02.687Z",
     "stale": false
    },
    {
@@ -65,7 +65,7 @@
     "city": "Crown Heights",
     "status": "ok",
     "count": 11605,
-    "checked": "2026-11-28T16:55:53.757Z",
+    "checked": "2026-11-29T01:17:34.121Z",
     "stale": false
    },
    {
@@ -73,7 +73,7 @@
     "city": "Crown Heights",
     "status": "ok",
     "count": 6486,
-    "checked": "2026-11-28T16:54:27.253Z",
+    "checked": "2026-11-29T01:16:17.503Z",
     "stale": false
    },
    {
@@ -81,7 +81,7 @@
     "city": "Crown Heights",
     "status": "ok",
     "count": 740,
-    "checked": "2026-11-28T16:53:14.311Z",
+    "checked": "2026-11-29T01:15:04.427Z",
     "stale": false
    },
    {
@@ -89,7 +89,7 @@
     "city": "Lakewood",
     "status": "ok",
     "count": 11081,
-    "checked": "2026-11-28T16:55:45.061Z",
+    "checked": "2026-11-29T01:17:42.881Z",
     "stale": false
    },
    {
@@ -97,7 +97,7 @@
     "city": "Lakewood",
     "status": "ok",
     "count": 10245,
-    "checked": "2026-11-28T16:55:13.910Z",
+    "checked": "2026-11-29T01:17:07.242Z",
     "stale": false
    },
    {
@@ -105,7 +105,7 @@
     "city": "Five Towns",
     "status": "ok",
     "count": 9007,
-    "checked": "2026-11-28T16:58:04.537Z",
+    "checked": "2026-11-29T01:19:51.664Z",
     "stale": false
    },
    {
@@ -169,7 +169,7 @@
     "city": "Williamsburg",
     "status": "ok",
     "count": 13005,
-    "checked": "2026-11-28T16:55:52.346Z",
+    "checked": "2026-11-29T01:17:42.744Z",
     "stale": false
    },
    {
@@ -184,8 +184,8 @@
     "name": "Chestnut Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 8600,
-    "checked": "2026-11-28T16:56:05.050Z",
+    "count": 8601,
+    "checked": "2026-11-29T01:17:52.413Z",
     "stale": false
    },
    {
@@ -199,39 +199,39 @@
   ]
  },
  "deals": {
-  "updated": "2026-11-28T17:04:04.929Z",
+  "updated": "2026-11-29T01:26:29.411Z",
   "verified": 0,
-  "feed": 611,
+  "feed": 582,
   "sources": [
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=time",
     "ok": true,
-    "kept": 39
+    "kept": 43
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=hotness",
     "ok": true,
-    "kept": 16
+    "kept": 19
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
     "ok": true,
-    "kept": 29
+    "kept": 34
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c39/Computers/?rss=1",
     "ok": true,
-    "kept": 39
+    "kept": 23
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
     "ok": true,
-    "kept": 30
+    "kept": 34
    },
    {
     "src": "DealNews",
@@ -249,13 +249,13 @@
     "src": "DealNews",
     "url": "https://www.dealnews.com/c220/Toys/?rss=1",
     "ok": true,
-    "kept": 8
+    "kept": 7
    },
    {
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 464
+    "kept": 439
    }
   ]
  },
