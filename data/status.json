@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-08T07:54:14.993Z",
+ "run_at": "2026-12-08T10:59:48.418Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2026-12-07T21:56:21.979Z",
-  "stores_ok": 14,
+  "updated": "2026-12-08T10:58:05.477Z",
+  "stores_ok": 9,
   "stores_total": 23,
-  "items": 118737,
-  "rows": 269317,
-  "multi_store_items": 40186,
-  "reused_stores": 9,
-  "name_matched_offers": 9163,
+  "items": 118719,
+  "rows": 269290,
+  "multi_store_items": 40185,
+  "reused_stores": 14,
+  "name_matched_offers": 9182,
   "merge_only": false,
   "stores": [
    {
@@ -55,10 +55,10 @@
    {
     "name": "Empire Kosher",
     "city": "Crown Heights",
-    "status": "ok",
-    "count": 9895,
+    "status": "error",
+    "count": 9872,
     "checked": "2026-12-07T21:55:02.061Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "The Market Place (KosherFamily)",
@@ -71,18 +71,18 @@
    {
     "name": "Koshertown",
     "city": "Crown Heights",
-    "status": "ok",
-    "count": 6432,
+    "status": "error",
+    "count": 6429,
     "checked": "2026-12-07T21:54:31.141Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "House of Glatt",
     "city": "Crown Heights",
-    "status": "ok",
+    "status": "error",
     "count": 734,
     "checked": "2026-12-07T21:53:07.581Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "Seasons Lakewood",
@@ -95,10 +95,10 @@
    {
     "name": "Nutmeg Kosher Market",
     "city": "Lakewood",
-    "status": "ok",
-    "count": 10437,
+    "status": "error",
+    "count": 10435,
     "checked": "2026-12-07T21:55:10.104Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "Seasons Lawrence",
@@ -167,10 +167,10 @@
    {
     "name": "Rosemary Kosher Supermarket",
     "city": "Williamsburg",
-    "status": "ok",
-    "count": 13172,
+    "status": "error",
+    "count": 13166,
     "checked": "2026-12-07T21:55:54.409Z",
-    "stale": false
+    "stale": true
    },
    {
     "name": "Foodoo Kosher",
@@ -184,8 +184,8 @@
     "name": "Chestnut Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 8656,
-    "checked": "2026-12-07T21:56:20.695Z",
+    "count": 8630,
+    "checked": "2026-12-08T10:58:04.113Z",
     "stale": false
    },
    {
@@ -199,15 +199,15 @@
   ]
  },
  "deals": {
-  "updated": "2026-12-07T21:56:22.414Z",
+  "updated": "2026-12-08T10:58:05.895Z",
   "verified": 0,
-  "feed": 420,
+  "feed": 429,
   "sources": [
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=time",
     "ok": true,
-    "kept": 38
+    "kept": 28
    },
    {
     "src": "DealNews",
@@ -231,31 +231,31 @@
     "src": "DealNews",
     "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
     "ok": true,
-    "kept": 36
+    "kept": 32
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c206/Home-Garden/Kitchen/?rss=1",
     "ok": true,
-    "kept": 17
+    "kept": 15
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c238/Tools-Hardware/?rss=1",
     "ok": true,
-    "kept": 9
+    "kept": 10
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c220/Toys/?rss=1",
     "ok": true,
-    "kept": 1
+    "kept": 4
    },
    {
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 290
+    "kept": 311
    }
   ]
  },
