@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T23:37:31.749Z",
+ "run_at": "2026-12-09T07:11:11.524Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
   "updated": "2026-12-08T23:35:33.228Z",
@@ -266,7 +266,7 @@
    "state": "ok",
    "offers": 100,
    "top_deals": 40,
-   "matches": 20,
+   "matches": 21,
    "api_calls": 94
   },
   {
