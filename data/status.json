@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-10T17:20:29.995Z",
+ "run_at": "2026-12-10T19:46:07.201Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2026-12-10T03:03:16.133Z",
+  "updated": "2026-12-10T19:44:15.546Z",
   "stores_ok": 9,
   "stores_total": 23,
-  "items": 118723,
-  "rows": 269353,
-  "multi_store_items": 40192,
+  "items": 118714,
+  "rows": 269302,
+  "multi_store_items": 40191,
   "reused_stores": 14,
-  "name_matched_offers": 9184,
+  "name_matched_offers": 9182,
   "merge_only": false,
   "stores": [
    {
@@ -184,8 +184,8 @@
     "name": "Chestnut Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 8693,
-    "checked": "2026-12-10T03:03:14.812Z",
+    "count": 8642,
+    "checked": "2026-12-10T19:44:14.203Z",
     "stale": false
    },
    {
@@ -199,33 +199,33 @@
   ]
  },
  "deals": {
-  "updated": "2026-12-10T03:03:16.542Z",
+  "updated": "2026-12-10T19:44:15.964Z",
   "verified": 0,
-  "feed": 576,
+  "feed": 558,
   "sources": [
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=time",
     "ok": true,
-    "kept": 28
+    "kept": 35
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=hotness",
     "ok": true,
-    "kept": 25
+    "kept": 26
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
     "ok": true,
-    "kept": 24
+    "kept": 26
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c39/Computers/?rss=1",
     "ok": true,
-    "kept": 20
+    "kept": 19
    },
    {
     "src": "DealNews",
@@ -255,7 +255,7 @@
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 436
+    "kept": 413
    }
   ]
  },
@@ -266,7 +266,7 @@
    "state": "ok",
    "offers": 100,
    "top_deals": 40,
-   "matches": 20,
+   "matches": 21,
    "api_calls": 94
   },
   {
