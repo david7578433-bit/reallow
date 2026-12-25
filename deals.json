@@ -1,11 +1,284 @@
 {
  "site": "RealLow",
- "updated": "2026-12-25T00:17:56.059Z",
+ "updated": "2026-12-25T06:12:53.173Z",
  "post_of_the_day": null,
  "how_checked": "Top: deals opened and checked on the store's own page by hand (kept 72 hours). Feed: deals the RealLow robot reads every 4 hours from public deal feeds (Slickdeals, DealNews, TechBargains). A feed deal is kept only when the source states a clear price and the deal is not expired; the store's page is the final word.",
  "hot": 40,
  "deals": [],
  "feed": [
+  {
+   "title": "LEGO Technic Mighty Machines for $3 + free shipping w/ $35",
+   "price": 3.49,
+   "was": null,
+   "store": "Target",
+   "url": "https://www.dealnews.com/products/LEGO/LEGO-Technic-Mighty-Machines/576213.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T02:15:35.000Z",
+   "cats": [
+    "kids"
+   ],
+   "score": 0,
+   "id": "fYyMTMuaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "LEGO Star Wars TIE Advanced Mini-Build for $3 + free shipping w/ $35",
+   "price": 3.49,
+   "was": null,
+   "store": "Target",
+   "url": "https://www.dealnews.com/products/LEGO/LEGO-Star-Wars-TIE-Advanced-Mini-Build/576212.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T02:11:34.000Z",
+   "cats": [
+    "kids"
+   ],
+   "score": 0,
+   "id": "f2MjEyLmh0bWw",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "​Mattel Jurassic World Hammond Collection Allosaurus for $39 + free shipping",
+   "price": 39,
+   "was": null,
+   "store": "Amazon",
+   "url": "https://www.dealnews.com/Mattel-Jurassic-World-Hammond-Collection-Allosaurus-for-39-free-shipping/22536124.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:58:43.000Z",
+   "cats": [
+    "kids"
+   ],
+   "score": 0,
+   "id": "fNjEyNC5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "LeClassiqueShop Car Trunk Organizer for SUV & Truck Cargo Storage for $34 + free shipping",
+   "price": 34,
+   "was": 40,
+   "store": "Amazon",
+   "url": "https://www.dealnews.com/Le-Classique-Shop-Car-Trunk-Organizer-for-SUV-Truck-Cargo-Storage-for-34-free-shipping/22536123.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:54:15.000Z",
+   "cats": [
+    "tools",
+    "home"
+   ],
+   "score": 0,
+   "id": "f2MTIzLmh0bWw",
+   "checked": "2026-12-25T06:12:53.173Z",
+   "pct_off": 15
+  },
+  {
+   "title": "Colgate Kids Harry Potter Electric Toothbrush 4-Pack for $18 + free shipping w/ Prime",
+   "price": 18,
+   "was": null,
+   "store": "Amazon",
+   "url": "https://www.dealnews.com/Colgate-Kids-Harry-Potter-Electric-Toothbrush-4-Pack-for-18-free-shipping-w-Prime/22536122.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:50:02.000Z",
+   "cats": [
+    "kids"
+   ],
+   "score": 0,
+   "id": "fNjEyMi5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "LEGO Speed Champions BMW M3 (E30) for $20 + free shipping",
+   "price": 20,
+   "was": null,
+   "store": "eBay",
+   "url": "https://www.dealnews.com/products/LEGO/LEGO-Speed-Champions-BMW-M3-E30/576211.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:37:39.000Z",
+   "cats": [
+    "kids"
+   ],
+   "score": 0,
+   "id": "fYyMTEuaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Yankee Candle Cherries on Snow Original Jar Candle for $15 + free shipping w/ $75",
+   "price": 15,
+   "was": 35,
+   "store": "Yankee Candle",
+   "url": "https://www.dealnews.com/Yankee-Candle-Cherries-on-Snow-Original-Jar-Candle-for-15-free-shipping-w-75/22536118.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:37:26.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fYxMTguaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z",
+   "pct_off": 57
+  },
+  {
+   "title": "Yankee Candle Semi-Annual Clearance Sale: Up to 75% off + free shipping w/ $75",
+   "price": 75,
+   "was": null,
+   "store": "Yankee Candle",
+   "url": "https://www.dealnews.com/Yankee-Candle-Semi-Annual-Clearance-Sale-Up-to-75-off-free-shipping-w-75/22536117.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:35:29.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fNjExNy5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Eco-Worthy 5.5kW 48V Split Phase Off-Grid Solar Inverter for $401 + free shipping",
+   "price": 401,
+   "was": null,
+   "store": "eBay",
+   "url": "https://www.dealnews.com/Eco-Worthy-5-5-k-W-48-V-Split-Phase-Off-Grid-Solar-Inverter-for-401-free-shipping/22536116.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:28:56.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fNjExNi5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Certified Refurb Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds for $61 + free shipping",
+   "price": 61,
+   "was": null,
+   "store": "eBay",
+   "url": "https://www.dealnews.com/products/Sony-Electronics/Sony-Link-Buds-Clip-Open-Ear-Truly-Wireless-Earbuds/576210.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:18:05.000Z",
+   "cats": [
+    "tech"
+   ],
+   "score": 0,
+   "id": "fNjIxMC5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Jay Leno's Garage 8-Piece Ultimate Car Wash Bucket Kit for $39 + free shipping",
+   "price": 39,
+   "was": null,
+   "store": "Walmart",
+   "url": "https://www.dealnews.com/Jay-Lenos-Garage-8-Piece-Ultimate-Car-Wash-Bucket-Kit-for-39-free-shipping/22536113.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T01:09:09.000Z",
+   "cats": [
+    "tools"
+   ],
+   "score": 0,
+   "id": "f2MTEzLmh0bWw",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Superone 4-in-1 Retractable Charger with USB-C and Apple Charging Cables $11.96",
+   "price": 11.96,
+   "was": null,
+   "store": "Amazon",
+   "url": "https://www.amazon.com/dp/B0F489RJZS",
+   "src": "TechBargains",
+   "posted": "2026-12-25T01:06:00.000Z",
+   "cats": [
+    "tech"
+   ],
+   "score": 0,
+   "id": "fMEY0ODlSSlpT",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Tripcomp 4-Piece Hardside Luggage Set for $76 + free shipping",
+   "price": 76,
+   "was": null,
+   "store": "Walmart",
+   "url": "https://www.dealnews.com/Tripcomp-4-Piece-Hardside-Luggage-Set-for-76-free-shipping/22536104.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:39:59.000Z",
+   "cats": [
+    "travel"
+   ],
+   "score": 0,
+   "id": "fYxMDQuaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Reversible Hearts 100% Cotton Table Runner for $3 + free shipping w/ $35",
+   "price": 3.18,
+   "was": null,
+   "store": "Walmart",
+   "url": "https://www.dealnews.com/Reversible-Hearts-100-Cotton-Table-Runner-for-3-free-shipping-w-35/22536103.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:37:17.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fNjEwMy5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "L.L.Bean Women's Light & Airy Anorak for $25 + free shipping w/ $75",
+   "price": 25,
+   "was": null,
+   "store": "L.L.Bean",
+   "url": "https://www.dealnews.com/L-L-Bean-Womens-Light-Airy-Anorak-for-25-free-shipping-w-75/22536098.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:23:08.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "f2MDk4Lmh0bWw",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "World Market Red Ticket Clearance Sale: Extra 25% off + free shipping w/ $59",
+   "price": 59,
+   "was": null,
+   "store": "World Market",
+   "url": "https://www.dealnews.com/World-Market-Red-Ticket-Clearance-Sale-Extra-25-off-free-shipping-w-59/22536097.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:20:11.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fYwOTcuaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Goodyear UltraGrip Performance+ SUV Winter 225/60R17 103V XL Tire for $82 + free shipping",
+   "price": 82,
+   "was": null,
+   "store": "Walmart",
+   "url": "https://www.dealnews.com/Goodyear-Ultra-Grip-Performance-SUV-Winter-225-60-R17-103-V-XL-Tire-for-82-free-shipping/22536096.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:17:10.000Z",
+   "cats": [
+    "tools"
+   ],
+   "score": 0,
+   "id": "fYwOTYuaHRtbA",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Coach Rowan Pebbled Leather Satchel Bag for $189 + free shipping w/ $75",
+   "price": 189,
+   "was": null,
+   "store": "Coach",
+   "url": "https://www.dealnews.com/Coach-Rowan-Pebbled-Leather-Satchel-Bag-for-189-free-shipping-w-75/22536095.html",
+   "src": "DealNews",
+   "posted": "2026-12-25T00:16:50.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fNjA5NS5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
   {
    "title": "Coach Outlet Sale: Up to 75% off + free shipping w/ $75",
    "price": 75,
@@ -19,7 +292,7 @@
    ],
    "score": 0,
    "id": "fYwODguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 47
   },
   {
@@ -35,7 +308,7 @@
    ],
    "score": 0,
    "id": "fNjA4Ny5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "McCormick Mayonesa Mayonnaise w/ Lime Juice 10.3-oz. Bottle 6-Pack for $7.97 via Sub & Save + free shipping w/ Prime",
@@ -50,7 +323,7 @@
    ],
    "score": 0,
    "id": "fYwNzYuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Crate & Barrel 6-Piece Silicone Nonstick Bakeware Set for $100 + free shipping",
@@ -65,7 +338,7 @@
    ],
    "score": 0,
    "id": "fYwNjIuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Spyder Women's Super Soft Sherpa Trapper Hat for $14 + free shipping w/ Prime",
@@ -80,7 +353,7 @@
    ],
    "score": 0,
    "id": "fNjA2MS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Spyder Men's Sherpa Ear Flap Panel Hat for $10 + free shipping w/ Prime",
@@ -95,23 +368,7 @@
    ],
    "score": 0,
    "id": "fNjA0Ny5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "The Big One Disney's Holiday Oversized Supersoft Plush Throw Blanket for $13 + free shipping w/ $49",
-   "price": 13,
-   "was": null,
-   "store": "Kohl's",
-   "url": "https://www.dealnews.com/The-Big-One-Disneys-Holiday-Oversized-Supersoft-Plush-Throw-Blanket-for-13-free-shipping-w-49/22536038.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T23:15:59.000Z",
-   "cats": [
-    "kids",
-    "home"
-   ],
-   "score": 0,
-   "id": "fNjAzOC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yamaha C40II Classical Guitar for $180 + free shipping",
@@ -126,23 +383,8 @@
    ],
    "score": 0,
    "id": "f2MjAxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 10
-  },
-  {
-   "title": "Sonoma Goods For Life Holiday Ultimate Performance 6-Piece Towel Set for $22 + free shipping w/ $49",
-   "price": 22,
-   "was": null,
-   "store": "Kohl's",
-   "url": "https://www.dealnews.com/Sonoma-Goods-For-Life-Holiday-Ultimate-Performance-6-Piece-Towel-Set-for-22-free-shipping-w-49/22536028.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T23:08:30.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "fYwMjguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
   },
   {
    "title": "Behringer POWERPLAY P16-HQ 16-Channel Personal Monitoring Mixer for $159 + free shipping",
@@ -158,7 +400,7 @@
    ],
    "score": 0,
    "id": "fYwMjMuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 24
   },
   {
@@ -174,7 +416,7 @@
    ],
    "score": 0,
    "id": "fYwMTEuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 32
   },
   {
@@ -190,24 +432,8 @@
    ],
    "score": 0,
    "id": "f2MDEwLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 45
-  },
-  {
-   "title": "Disney Mickey Mouse 2-Slice Toaster for $12 + free shipping w/ $49",
-   "price": 12,
-   "was": null,
-   "store": "Kohl's",
-   "url": "https://www.dealnews.com/Disney-Mickey-Mouse-2-Slice-Toaster-for-12-free-shipping-w-49/22536009.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T22:51:02.000Z",
-   "cats": [
-    "tech",
-    "kitchen"
-   ],
-   "score": 0,
-   "id": "fYwMDkuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
   },
   {
    "title": "MacKenzie-Childs Fergal the Frog Butler Decor for $300 + free shipping",
@@ -222,7 +448,7 @@
    ],
    "score": 0,
    "id": "f1OTk3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 40
   },
   {
@@ -238,7 +464,7 @@
    ],
    "score": 0,
    "id": "f1OTk2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 40
   },
   {
@@ -254,22 +480,7 @@
    ],
    "score": 0,
    "id": "f1OTkzLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Mooka True HEPA Air Purifier for $36 + free shipping",
-   "price": 35.99,
-   "was": null,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/products/Mooka/Mooka-B-D02-L-True-HEPA-Air-Purifier/529982.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T22:30:29.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "fk5ODIuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Double-Base 65.3\" Adjustable-Head Floor Lamp for $46 + free shipping",
@@ -284,7 +495,7 @@
    ],
    "score": 0,
    "id": "fk4NDkuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 19
   },
   {
@@ -300,7 +511,7 @@
    ],
    "score": 0,
    "id": "fU5NzguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ridgid 16-Gallon Wet/Dry Shop Vacuum for $60 + free shipping",
@@ -315,7 +526,7 @@
    ],
    "score": 0,
    "id": "f4ODI3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple AirPods 5 Active Noise Cancelling Wireless Earbuds $89",
@@ -330,7 +541,7 @@
    ],
    "score": 0,
    "id": "f5NTE2NzIwMTg",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Meta Glasses Gen 3 Adventurer 3K Video 12MP AI Glasses (Standard) + $50 Amazon Gift Card $254.00",
@@ -345,7 +556,7 @@
    ],
    "score": 0,
    "id": "fMEdYTEo5TjY2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fecomi Self-Leveling Galvanized Electrical Socket Outlet Spacer (10-Pack) $5.18",
@@ -360,7 +571,7 @@
    ],
    "score": 0,
    "id": "fMERIMjlDVDk1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Milwaukee 3-Piece Combination Electricians Pliers Set for $32 + free shipping",
@@ -375,7 +586,7 @@
    ],
    "score": 0,
    "id": "fYxNzguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yxk 64GB microSDXC Up to 90MB/s Read Speed Memory Card with SD Adapter $9.99",
@@ -390,7 +601,7 @@
    ],
    "score": 0,
    "id": "fMEhNVlM0MkZR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Roborock Qrevo Curv 2 Flow 20000Pa Obstacle Avoidance Robot Vacuum & Mop $549.99",
@@ -406,7 +617,7 @@
    ],
    "score": 0,
    "id": "fMEZYRzJCRFRK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Coolhut 300lbs Ergonomic Desk Chair with Lumbar Support $58.99",
@@ -422,7 +633,7 @@
    ],
    "score": 0,
    "id": "fNDY0MzM5MDM0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Skrmisda App Controlled Interactive Dog Ball $19.99",
@@ -437,7 +648,7 @@
    ],
    "score": 0,
    "id": "fMEhOMUpDUzRI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "S'well Eats 12oz Glass Prep Bowl (Set of 4) $15.00",
@@ -452,7 +663,7 @@
    ],
    "score": 0,
    "id": "fMDhWRDc4M0RT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amadaw 45\" 3-in-1 Extendable Snow Brush & Ice Scraper $16.49",
@@ -467,7 +678,7 @@
    ],
    "score": 0,
    "id": "fMEZNUkQ4UTk4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "MSI Cyborg 15.6\" 144Hz Intel Core 7 240H Gaming Laptop w/ NVIDIA GeForce RTX 5060 $999",
@@ -482,7 +693,7 @@
    ],
    "score": 0,
    "id": "f1NjYwNjUxMDg",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple MacBook Air 13.6\" M5 Chip 10-Core CPU 8-Core GPU 2560x1664 Laptop (16GB/512GB) $999",
@@ -497,7 +708,7 @@
    ],
    "score": 0,
    "id": "fMEdSMTQ5M1pW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lenovo Legion 5a AMD Ryzen 7 250 15.3\" 2560x1600Gaming Laptop w/ NVIDIA RTX 5070 $1299",
@@ -512,7 +723,7 @@
    ],
    "score": 0,
    "id": "fyNTYyNTc5OTA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jeevony 4\" DV180 Magnetic Aluminum Dryer Vent Connector Kit $19.98",
@@ -527,7 +738,7 @@
    ],
    "score": 0,
    "id": "fMERSUllNN0dM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Samsung P9 Express 512GB microSDXC Memory Card for $90 + free shipping",
@@ -543,7 +754,7 @@
    ],
    "score": 0,
    "id": "fNTk0MS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 40
   },
   {
@@ -559,7 +770,7 @@
    ],
    "score": 0,
    "id": "fMEMxS1BYUE05",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dewalt 2-Piece Double Ended Nut Driver Set $6.24",
@@ -574,7 +785,7 @@
    ],
    "score": 0,
    "id": "fMDlZOUcyNUNZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gihen Citrus Scent Garbage Disposal Tablets (24-Tablets) $5.98",
@@ -590,7 +801,7 @@
    ],
    "score": 0,
    "id": "fMEhKMjFLUjM3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Regis Stainless Steel Flat Washer Assortment Kit (549-Pieces) $5.99",
@@ -605,7 +816,7 @@
    ],
    "score": 0,
    "id": "fMEhCUFBGQk1I",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Sunpow 50ft 4-Layer Reinforced Hybrid Polymer Garden Hose with Hose Hanger $26.99",
@@ -620,7 +831,7 @@
    ],
    "score": 0,
    "id": "fMEhNUkhNMUJL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Homelove Reusable Organic Linen Cotton Lining Sourdough Natural Bread Storage Bag (2-Pack) $7.49",
@@ -635,7 +846,7 @@
    ],
    "score": 0,
    "id": "fMEdaUDNCRlBN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lisen 138W 4-USB Port Dual USB-C Retractable Car Charger $16.99",
@@ -651,7 +862,7 @@
    ],
    "score": 0,
    "id": "fMEgyTDVONEM3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Eudele Rustproof Stainless Steel Adhesive Shower Caddy (5-Pack) $9.99",
@@ -666,7 +877,7 @@
    ],
    "score": 0,
    "id": "fMEJMU0NZNlBS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Husky Rechargeable 25 dB Active Hearing Protection Earmuffs w/ Bluetooth for $30 + free shipping",
@@ -681,7 +892,7 @@
    ],
    "score": 0,
    "id": "f1OTIxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tchdio 17\"x24\" Non Slip Quick Dry Absorbent Thin Bath Mat $9.49",
@@ -696,7 +907,7 @@
    ],
    "score": 0,
    "id": "fMEhRWjVRMlg0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yeti Rambler 18oz Leakproof Vacuum Insulated Stainless Steel Bottle with Flip Cap $20.80",
@@ -712,7 +923,7 @@
    ],
    "score": 0,
    "id": "fMEhEN1lZVksz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Spindrift 12oz Blood Orange Tangerine Flavored Sparkling Water (24-Pack) $9.77",
@@ -727,7 +938,7 @@
    ],
    "score": 0,
    "id": "fMENWNjRZOVo3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Duratech 20V Cordless Angle Grinder Kit with 4x 1/2\" Discs $39.99",
@@ -742,7 +953,7 @@
    ],
    "score": 0,
    "id": "fMDlXUUtES0ZH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yesper 2000A 12000mAh 12V Jump Starter (8L Gas/6L Diesel) with 150PSI Air Compressor $25.99",
@@ -757,7 +968,7 @@
    ],
    "score": 0,
    "id": "fMEQzMU1aMzZC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Mefirt 6-Tier Over The Door Organizer $20.99",
@@ -772,7 +983,7 @@
    ],
    "score": 0,
    "id": "fMEYxQ001RkM4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Spriak 1500-Lumen 7-Mode Rechargeable Waterproof LED Pocket Flashlight (2-Piece) $11.54",
@@ -787,7 +998,7 @@
    ],
    "score": 0,
    "id": "fMEc0MTg1UDhK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Minthouz 4-in-1 100W GaN USB-C Charger Block $14.99",
@@ -802,7 +1013,7 @@
    ],
    "score": 0,
    "id": "fMERTMVZMUTMx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Military Style Bluetooth Smartwatch w/ LED Flashlight for $33 + free shipping w/ Prime",
@@ -818,7 +1029,7 @@
    ],
    "score": 0,
    "id": "fNTkyMC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dell 15 (formerly Inspiron 15 3000) Intel Core i5-1334U 15.6\" 1080p Touch Laptop $449.00",
@@ -833,7 +1044,7 @@
    ],
    "score": 0,
    "id": "fM4NzUxNTI5Ng",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kamrui AMD Ryzen 5 3500U Mini Desktop (8GB RAM, 256GB SSD) $220.99",
@@ -848,7 +1059,7 @@
    ],
    "score": 0,
    "id": "fMERORk5NVFBO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tonassy 25W Magnetic Portable Wireless Charging Pad (2-Pack) $7.09",
@@ -863,7 +1074,7 @@
    ],
    "score": 0,
    "id": "fMEhURFhGTDQx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Babbel Language Learning Lifetime Subscription (14-Languages) $129.99",
@@ -878,7 +1089,7 @@
    ],
    "score": 0,
    "id": "fbm92X2NvbW1z",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Mothers Mag & Aluminum Polish (10oz) $9.17",
@@ -893,7 +1104,7 @@
    ],
    "score": 0,
    "id": "fMDAwOUg1MTlZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Marsrock Oil-Based Permanent Paint Markers (8 Colors) $5.99",
@@ -909,7 +1120,7 @@
    ],
    "score": 0,
    "id": "fMEdHSEc2OEZR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Niimbot D110 203DPI 1500mAh Bluetooth Portable Mini Label Printer w/ Tape $7.19",
@@ -924,7 +1135,7 @@
    ],
    "score": 0,
    "id": "fMENaNldDSEdG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JoyLantern AX3000 WiFi 6 Extender Signal Booster w/ Ethernet Port for $66 + free shipping",
@@ -939,7 +1150,7 @@
    ],
    "score": 0,
    "id": "fNTkwMy5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Newdarren 225W 6-Port GaN USB Charging Station $17.49",
@@ -954,7 +1165,7 @@
    ],
    "score": 0,
    "id": "fMEhEUDdMTjE4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Home Accents Holiday Summit Twinkling Pine 7.5-Ft. Pre-Lit Tree for $50 + free shipping",
@@ -969,7 +1180,22 @@
    ],
    "score": 0,
    "id": "fNjE2OS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Tuozaiira 2.25\" Ultra Thin Flat Memory Foam Pillow with Cool-to-Touch Cover $23.99",
+   "price": 23.99,
+   "was": null,
+   "store": "Amazon",
+   "url": "https://www.amazon.com/dp/B0GJBHQPN6",
+   "src": "TechBargains",
+   "posted": "2026-12-24T21:26:00.000Z",
+   "cats": [
+    "home"
+   ],
+   "score": 0,
+   "id": "fMEdKQkhRUE42",
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tydse 2000mAh Rechargeable Portable Hand Warmers (2-Pack) with 10000mAh Charging Case $9.99",
@@ -984,7 +1210,7 @@
    ],
    "score": 0,
    "id": "fMERHOTFSV1cx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Windows 11 Professional (Digital Download & Key) $7.99",
@@ -999,7 +1225,7 @@
    ],
    "score": 0,
    "id": "flvLzJSTU8zNw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "ThermoMaven 0.5-Sec Instant Read NIST Certified Digital Meat Thermometer $6.99",
@@ -1014,7 +1240,7 @@
    ],
    "score": 0,
    "id": "fMERKWTJQV1RZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Phixero PhiCloud 8-in-1 25W GaN 4-Outlet 4-USB Power Strip with 10' Cord $10.39",
@@ -1029,7 +1255,7 @@
    ],
    "score": 0,
    "id": "fMEg5UlZKMkM5",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Wepetco 1080P HD Camera Foldable Drone with Adjustable Lens $20.39",
@@ -1045,7 +1271,7 @@
    ],
    "score": 0,
    "id": "fMEhHWFY2UldI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Office 2024 Lifetime License Software Key (Apple macOS) + Complete User Guide $14.99",
@@ -1060,22 +1286,7 @@
    ],
    "score": 0,
    "id": "f3MC1wYWdlcy8",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Frost Buddy Thicc Buddy 40 Texas A&M Aggies Insulated Tumbler w/ Lid & Straw for $16 + free shipping w/ Prime",
-   "price": 16,
-   "was": null,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/Frost-Buddy-Thicc-Buddy-40-Texas-A-M-Aggies-Insulated-Tumbler-w-Lid-Straw-for-16-free-shipping-w-Prime/22535900.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T21:21:12.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "fNTkwMC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lightswim 16.5' Industrial Endoscope Inspection Camera with 4.3\" IPS Screen $16.44",
@@ -1091,7 +1302,7 @@
    ],
    "score": 0,
    "id": "fMERTRlFWODlS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hiwrolat 3000K Warm White LED Motion Sensor Wireless Night Light (2-Pack) $11.99",
@@ -1106,7 +1317,7 @@
    ],
    "score": 0,
    "id": "fMEZINEszWktW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fandango $50 eGift Card $40.00",
@@ -1121,7 +1332,7 @@
    ],
    "score": 0,
    "id": "fMEZNWUo2M1JQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Superdanny 8-in-1 3' Short Extension Cord with Multiple Outlets $9.98",
@@ -1136,7 +1347,7 @@
    ],
    "score": 0,
    "id": "fMEdWRjEyWUhR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pursonic Electric Salt & Pepper Grinder Set for $30 + free shipping",
@@ -1151,7 +1362,7 @@
    ],
    "score": 0,
    "id": "f1ODg3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Costco Membership Offer: Earn $45 Digital Costco Shop Card with 1-Year Gold Star Membership $65",
@@ -1166,7 +1377,7 @@
    ],
    "score": 0,
    "id": "fc2hvcC1jYXJk",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Windows 11 Pro + Office Professional 2024 Software Key Bundle $12.99",
@@ -1181,7 +1392,7 @@
    ],
    "score": 0,
    "id": "fcy0xMS1wcm8v",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Visio 2024 Professional Project Management Software $27.98",
@@ -1196,7 +1407,7 @@
    ],
    "score": 0,
    "id": "fci13aW5kb3dz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Acenz 16-Color Ocean Projector Night Light with Remote $7.49",
@@ -1212,7 +1423,7 @@
    ],
    "score": 0,
    "id": "fMERRTENCS1E4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Office Professional 2021 (for Windows) Lifetime License $19.98",
@@ -1227,7 +1438,7 @@
    ],
    "score": 0,
    "id": "fbGljZW5zZS04",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Phixbear Ultra Thin Stainless Steel Magnetic Cabinet Door Catch (5-Pack) $7.25",
@@ -1242,7 +1453,7 @@
    ],
    "score": 0,
    "id": "fMEcyNTIxNEpZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LNDU IP65 HomeKey Smart Lock with Deadbolt $44.99",
@@ -1257,7 +1468,7 @@
    ],
    "score": 0,
    "id": "fMEdHSkRHNlBL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Honey Maid 14.4oz Original Gingerbread House Graham Crackers (3-Pack) $6.74",
@@ -1272,7 +1483,7 @@
    ],
    "score": 0,
    "id": "fMEJQUlRDSlRO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "StackSkills Unlimited: Lifetime Access Over 1000 Courses $14.38",
@@ -1287,7 +1498,7 @@
    ],
    "score": 0,
    "id": "f1bmxpbWl0ZWQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "TST 30MPH Speed Fat Tire Electric Bike (48V 15/25 Ah Battery, 70/110 Mile Range) $519.99",
@@ -1302,7 +1513,7 @@
    ],
    "score": 0,
    "id": "fMEhUSk1IMjRU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Buluwans Transformable Fidget Spinner (4-Pack) $5.99",
@@ -1317,7 +1528,7 @@
    ],
    "score": 0,
    "id": "fMEJaTDI5OTdE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Oderfun 12\" Full Tang Brisket Carving Knife $14.24",
@@ -1332,7 +1543,7 @@
    ],
    "score": 0,
    "id": "fMERSSkdISjc0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Curiosity Stream Standard Plan: Lifetime Subscription $87.98",
@@ -1347,7 +1558,7 @@
    ],
    "score": 0,
    "id": "fzY3JpcHRpb24",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Acemagic K1 AMD Ryzen 5 7430U Mini Desktop (16GB/1TB) $390.98",
@@ -1362,7 +1573,7 @@
    ],
    "score": 0,
    "id": "fMEgxNDZRM0pa",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lenovo V14 G5 Intel Core i7-13620H 14\" 1080p Business Laptop w/ 16GB RAM, 1TB SSD $629",
@@ -1377,7 +1588,7 @@
    ],
    "score": 0,
    "id": "fxNzQyNTMzMzM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fit King All-in-One Portable Cordless Air Compression Leg Massager $238.00",
@@ -1392,7 +1603,7 @@
    ],
    "score": 0,
    "id": "fMEcxOVhQOU1Y",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Art & Cook 5-Piece Nesting Stainless Steel Bowl Set for $20 + free shipping w/ $39",
@@ -1407,7 +1618,7 @@
    ],
    "score": 0,
    "id": "fNTg2NS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Chefman Obliterator 48-oz. Countertop Blender w/ Tamper & Scraper for $50 + free shipping",
@@ -1422,7 +1633,7 @@
    ],
    "score": 0,
    "id": "fYxNjAuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 67
   },
   {
@@ -1438,7 +1649,7 @@
    ],
    "score": 0,
    "id": "fNTg2Mi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "TCL 85\" 4K 144Hz QD-Mini-LED AI Smart Fire TV $864.78",
@@ -1453,7 +1664,7 @@
    ],
    "score": 0,
    "id": "fMEdQOVFCWEJK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Eufy S4 4K Solar Wireless EufyCam Security System (4-Cam) $949.99",
@@ -1468,7 +1679,7 @@
    ],
    "score": 0,
    "id": "fMEZIMlk4NlhE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Holiday Living Pop-Up Snowman Outdoor Decoration for $32 + free shipping",
@@ -1483,23 +1694,8 @@
    ],
    "score": 0,
    "id": "fNTg0My5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 75
-  },
-  {
-   "title": "Kobalt XTR 24-Volt Variable Speed Brushless Cordless Reciprocating Saw for $99 + free shipping",
-   "price": 99,
-   "was": null,
-   "store": "Lowe's",
-   "url": "https://www.dealnews.com/Kobalt-XTR-24-Volt-Variable-Speed-Brushless-Cordless-Reciprocating-Saw-for-99-free-shipping/22535842.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T20:37:18.000Z",
-   "cats": [
-    "tools"
-   ],
-   "score": 0,
-   "id": "fU4NDIuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
   },
   {
    "title": "Craftsman Versastack 1/4\" Drive 20-Piece Metric & SAE Mechanics Tool Set w/ Hard Case for $20 + free shipping w/ $25",
@@ -1514,7 +1710,7 @@
    ],
    "score": 0,
    "id": "f1ODM5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 46
   },
   {
@@ -1530,7 +1726,7 @@
    ],
    "score": 0,
    "id": "fMERDWjlQUkNQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Basics MFi Certified USB-C to Lightning Fast Charging Cable for $5 + free shipping w/ Prime",
@@ -1545,7 +1741,7 @@
    ],
    "score": 0,
    "id": "fU4MzguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ufree Men's 5-Speed 9000 RPM Hair Clippers with DLC Blades $29.99",
@@ -1560,7 +1756,7 @@
    ],
    "score": 0,
    "id": "fMEZMMkJaWDJS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lenox Comforter Sets at Macy's for $25 + free shipping w/ $39",
@@ -1575,7 +1771,7 @@
    ],
    "score": 0,
    "id": "fU4MjIuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Malacasa Vintage Relief Ceramic Dinnerware Set (16-Pieces) $37.99",
@@ -1590,7 +1786,7 @@
    ],
    "score": 0,
    "id": "fMEdGQ0o2VllU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "DREO 1500W Space Heater w/ 70° Oscillation & Remote for $50 + free shipping",
@@ -1605,7 +1801,7 @@
    ],
    "score": 0,
    "id": "fNTgyMC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kobalt 24V Max 25-CFM Cordless High Volume Inflator for $29 + free shipping",
@@ -1620,7 +1816,7 @@
    ],
    "score": 0,
    "id": "fNjE1My5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Reeaix 59\"x39\" 80W Soft Flannel Sherpa Car Heated Blanket $49.99",
@@ -1636,7 +1832,7 @@
    ],
    "score": 0,
    "id": "fMEhDVFRETDFI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Casacomoda Triple Wide 5-Tier Rustic Industrial Bookshelf w/ 15 Open Shelves for $50 + free shipping",
@@ -1651,7 +1847,7 @@
    ],
    "score": 0,
    "id": "fNTgxNi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 64
   },
   {
@@ -1667,7 +1863,7 @@
    ],
    "score": 0,
    "id": "fg4NjguaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Klein Tools 2.8mm Mechanical Carpenter Pencil with 4 Refills for $9 + free shipping w/ Prime",
@@ -1682,7 +1878,7 @@
    ],
    "score": 0,
    "id": "fxNzkxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 12oz Vanilla Wafers $2.33",
@@ -1697,7 +1893,7 @@
    ],
    "score": 0,
    "id": "fMDdXWFdLOFM2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ecoself Air Purifier w/ 360° Air Intake for $60 + free shipping",
@@ -1712,7 +1908,7 @@
    ],
    "score": 0,
    "id": "f0OTg3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "S'well 17oz Triple Layered Vacuum Insulated Stainless Steel Water Bottle $10.00",
@@ -1728,24 +1924,7 @@
    ],
    "score": 0,
    "id": "fMENKNVJGV0JT",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Blink Outdoor 4 5-Camera System for $75 + free shipping",
-   "price": 75,
-   "was": 300,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/products/Blink/Blink-Outdoor-4-5-Camera-System/491527.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T20:10:00.000Z",
-   "cats": [
-    "tech",
-    "home"
-   ],
-   "score": 0,
-   "id": "fxNTI3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
-   "pct_off": 75
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Sunlu 1.75mm PETG 3D Printer Filament $13.29",
@@ -1760,7 +1939,7 @@
    ],
    "score": 0,
    "id": "fMERKUzNQSlZY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "DeWalt Elite Series 100-Piece 1/4\" Impact Driver Bit Set for $35 + free shipping",
@@ -1775,7 +1954,7 @@
    ],
    "score": 0,
    "id": "f1Nzk2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jabra Engage Link USB-C Control Unit for $10 + free shipping w/ Prime",
@@ -1790,7 +1969,7 @@
    ],
    "score": 0,
    "id": "f1Nzk1Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "DeWalt Heavy Duty IP55 Open Ear Bluetooth 5.3 Wireless Earbuds w/ Earhooks for $108 + free shipping w/ Prime",
@@ -1806,7 +1985,7 @@
    ],
    "score": 0,
    "id": "f2MTQ4Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 20
   },
   {
@@ -1823,7 +2002,7 @@
    ],
    "score": 0,
    "id": "fU3ODQuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kobalt Polyester General Construction Tool Pouch for $13 + free shipping w/ $25",
@@ -1839,7 +2018,7 @@
    ],
    "score": 0,
    "id": "f1NzgyLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "EDJO Wireless Keyboard and Mouse with 2.4 GHz USB-A Receiver $26.99",
@@ -1854,7 +2033,7 @@
    ],
    "score": 0,
    "id": "fMEdUTFlYSDc3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "WORKPRO 6-Piece Magnetic Screwdriver Set w/ Organizer for $7 + free shipping w/ $35",
@@ -1870,7 +2049,7 @@
    ],
    "score": 0,
    "id": "f1NzgxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Husky 3-Ton Low Profile Floor Jack w/ Quick Lift for $139 + free shipping",
@@ -1885,7 +2064,7 @@
    ],
    "score": 0,
    "id": "fNTc3Ni5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bosch 18-Volt Brushless 1/2\" Cordless Screwdriver w/ Battery & Charger for $79 + free shipping",
@@ -1901,7 +2080,7 @@
    ],
    "score": 0,
    "id": "fNTc2Mi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple 2026 Mac Studio M5 Max 18-Core CPU / 32-Core GPU Desktop w/ 36GB RAM, 512GB SSD $2249",
@@ -1916,7 +2095,7 @@
    ],
    "score": 0,
    "id": "fMEhHS1NRTVg2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "DeWalt ToughSound Pro 22W Heavy Duty Magnetic Bluetooth Speaker for $94 + free shipping",
@@ -1932,7 +2111,7 @@
    ],
    "score": 0,
    "id": "fNjE0MS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "onn 49\" Curved Dual FHD Gaming Monitor for $349 + free shipping",
@@ -1947,7 +2126,7 @@
    ],
    "score": 0,
    "id": "fNjE0MC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Samsung QN90H Series QN65QN90HAFXZA 65\" 4K HDR QLED UHD Smart TV for $1,000 + free shipping",
@@ -1962,7 +2141,7 @@
    ],
    "score": 0,
    "id": "fYxMzkuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 1.1oz Dill Weed $2.33",
@@ -1978,7 +2157,7 @@
    ],
    "score": 0,
    "id": "fMDdXMVdWWFgz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Basics 25W Qi2.2 Wireless Charging Pad with Kickstand $11.04",
@@ -1993,7 +2172,7 @@
    ],
    "score": 0,
    "id": "fMEZQRFlMUVJX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ensure Plus Nutrition Shake With Fiber (Vanilla, 24-Pack) $30.46",
@@ -2008,7 +2187,7 @@
    ],
    "score": 0,
    "id": "fMDdDVzkxODZE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lumary 100' 60 LEDs Dual-Output Permanent Outdoor Lights $159.99",
@@ -2023,7 +2202,7 @@
    ],
    "score": 0,
    "id": "fMEg1SzVZNVI3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple AirPods Max 2 Active Noise Cancelling Wireless Headphones $399",
@@ -2038,7 +2217,7 @@
    ],
    "score": 0,
    "id": "fMEdTUllYWk01",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amisare Wooden Handle Silicone Cooking Spoon & Spatula (2-Pack) $8.24",
@@ -2053,7 +2232,7 @@
    ],
    "score": 0,
    "id": "fMEhHQjUxMlg0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 16oz Ground Mustard $2.67",
@@ -2068,7 +2247,7 @@
    ],
    "score": 0,
    "id": "fMDhINjg0OVYz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dash Everyday 6-Slice Air Fryer Toaster Oven for $40 + free shipping",
@@ -2083,7 +2262,7 @@
    ],
    "score": 0,
    "id": "f1NzM2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Popfavor Queen Sheet Set with 100% Viscose Derived from Bamboo $28.26",
@@ -2098,7 +2277,7 @@
    ],
    "score": 0,
    "id": "fMEcxQloySFlD",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Blissy 22 Momme 100% Mulberry Silk Pillowcase w/ Hidden Zipper for $50 + free shipping w/ Prime",
@@ -2113,7 +2292,7 @@
    ],
    "score": 0,
    "id": "f1NzE5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Warm & Cozy 3-Piece Faux Fur Bubble Comforter Set for $80 + $7.50 shipping",
@@ -2128,7 +2307,7 @@
    ],
    "score": 0,
    "id": "f1NzE4Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 20
   },
   {
@@ -2144,7 +2323,7 @@
    ],
    "score": 0,
    "id": "fNTkxODA2Mzc3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "TECKNET TK-MS109 Ergonomic Wireless Bluetooth Vertical Mouse for $13 + free shipping w/ Prime",
@@ -2159,7 +2338,7 @@
    ],
    "score": 0,
    "id": "f1NzE2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vivitar AMOLED Smart Watch w/ GPS & Bluetooth Calls for $50 + free shipping",
@@ -2174,7 +2353,7 @@
    ],
    "score": 0,
    "id": "fNTcxNS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 29
   },
   {
@@ -2191,23 +2370,23 @@
    ],
    "score": 0,
    "id": "fMEdITFpGUlc2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
-   "title": "ASUS Vivobook 14 Snapdragon X 2 14\" Laptop for $380 + free shipping",
-   "price": 380,
-   "was": 700,
-   "store": "Best Buy",
-   "url": "https://www.dealnews.com/ASUS-Vivobook-14-Snapdragon-X-2-14-Laptop-for-380-free-shipping/22535694.html",
+   "title": "Hunter True HEPA Digital Tower Air Purifier for $60 + free shipping",
+   "price": 60,
+   "was": 150,
+   "store": "HSN",
+   "url": "https://www.dealnews.com/products/Hunter/Hunter-True-HEPA-Digital-Tower-Air-Purifier/576125.html",
    "src": "DealNews",
-   "posted": "2026-12-24T18:52:59.000Z",
+   "posted": "2026-12-24T18:53:29.000Z",
    "cats": [
-    "tech"
+    "home"
    ],
    "score": 0,
-   "id": "fNTY5NC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
-   "pct_off": 46
+   "id": "fNjEyNS5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z",
+   "pct_off": 60
   },
   {
    "title": "JanSport 34L Woodland Camo Backpack $22.99",
@@ -2222,7 +2401,7 @@
    ],
    "score": 0,
    "id": "fuZC1jYW1vLTE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Workpro Corrosion Protection Magnetic Screwdrivers Set (6-Pieces) with Organizer $6.99",
@@ -2237,7 +2416,7 @@
    ],
    "score": 0,
    "id": "fE2ODA2NTAxMg",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Chase Private Client Checking℠ for $3,000 bonus w/ new account",
@@ -2252,7 +2431,7 @@
    ],
    "score": 0,
    "id": "f1NDc4Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JanSport 34L Denier Polyester Laptop Backpack (Various Color) $19.99",
@@ -2268,7 +2447,7 @@
    ],
    "score": 0,
    "id": "fLWNob2ljZS0w",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple Watch SE 3 40mm GPS Smartwatch for $179 + free shipping w/ Prime",
@@ -2283,7 +2462,7 @@
    ],
    "score": 0,
    "id": "fU2NTkuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 28
   },
   {
@@ -2299,7 +2478,7 @@
    ],
    "score": 0,
    "id": "fNTY1Ny5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Cole Haan Men's Outerwear Sale: Up to 60% off + free shipping w/ $99",
@@ -2314,7 +2493,7 @@
    ],
    "score": 0,
    "id": "fU2NTYuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hisense VoyageBoom Portable Bluetooth 6.0 Speaker $199.99",
@@ -2329,7 +2508,7 @@
    ],
    "score": 0,
    "id": "fMEg3WDNTNkZO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Casio F91W Series 18.5mm Water Resistant Digital Watch $21.92",
@@ -2345,7 +2524,7 @@
    ],
    "score": 0,
    "id": "fMDAwR0FXU0RH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "CASETiFY Essentials Ripple Case w/ MagSafe for Apple iPhone 16 for $10 + free shipping",
@@ -2360,7 +2539,7 @@
    ],
    "score": 0,
    "id": "fNTYzNi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 81
   },
   {
@@ -2377,7 +2556,7 @@
    ],
    "score": 0,
    "id": "fU2MzMuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 31
   },
   {
@@ -2394,7 +2573,7 @@
    ],
    "score": 0,
    "id": "fMEdRMzNTV1ha",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Uineer 12800 DPI Tri-Mode Bluetooth Wireless Mouse for $17 + free shipping w/ Prime",
@@ -2409,7 +2588,7 @@
    ],
    "score": 0,
    "id": "fU1OTYuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ezy Storage 18L Plastic Bunker Tough Storage Tub (6-Pack) $35.82",
@@ -2424,38 +2603,22 @@
    ],
    "score": 0,
    "id": "fxMzY2NjQ4Njk",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
-   "title": "Amazon Kindle 16GB 6\" E-Reader (2026) for $120 + free shipping",
-   "price": 120,
-   "was": 150,
-   "store": "Best Buy",
-   "url": "https://www.dealnews.com/Amazon-Kindle-16-GB-6-E-Reader-2026-for-120-free-shipping/22535593.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T17:36:09.000Z",
-   "cats": [
-    "tech"
-   ],
-   "score": 0,
-   "id": "fNTU5My5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
-   "pct_off": 20
-  },
-  {
-   "title": "Macy's Balsam Reversible 3-Piece Comforter Sets for $15 + free shipping w/ $39",
-   "price": 15,
+   "title": "Maggi Korean Spicy BBQ Instant Noodles 4-Pack, 3 Pack for $12 + free shipping w/ $35",
+   "price": 12,
    "was": null,
-   "store": "Macy's",
-   "url": "https://www.dealnews.com/Macys-Balsam-Reversible-3-Piece-Comforter-Sets-for-15-free-shipping-w-39/22535575.html",
+   "store": "Walmart",
+   "url": "https://www.dealnews.com/Maggi-Korean-Spicy-BBQ-Instant-Noodles-4-Pack-3-Pack-for-12-free-shipping-w-35/22535594.html",
    "src": "DealNews",
-   "posted": "2026-12-24T17:23:48.000Z",
+   "posted": "2026-12-24T17:37:07.000Z",
    "cats": [
     "home"
    ],
    "score": 0,
-   "id": "fNTU3NS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "id": "fNTU5NC5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fustaar X13 Bone Conduction Bluetooth 6.0 Open Ear Headphones $18.99",
@@ -2470,7 +2633,7 @@
    ],
    "score": 0,
    "id": "fMEhWQlpTTFRM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 2.6oz Ground Cumin $1.21",
@@ -2485,7 +2648,7 @@
    ],
    "score": 0,
    "id": "fMDdWWEwySlJH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "iVANKY 3.3' 120Gbps Thunderbolt 5 Cable $18.99",
@@ -2500,7 +2663,7 @@
    ],
    "score": 0,
    "id": "fMERZSkdQOURC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lenovo Legion 5a Ryzen 15.3\" Gaming Laptop w/ RTX 5070 for $1,299 + free shipping",
@@ -2515,7 +2678,7 @@
    ],
    "score": 0,
    "id": "f1NTU1Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Workpro Adjustable Wrench Set with Ergonomic Grip (3-Pieces) $10.99",
@@ -2530,7 +2693,7 @@
    ],
    "score": 0,
    "id": "fE4MTYxOTk4NQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Anker 10-Foot Bio-Nylon USB-C to Lightning Cable for $9 + free shipping w/ Prime",
@@ -2545,7 +2708,7 @@
    ],
    "score": 0,
    "id": "fU1MjMuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "180L Foldable Wardrobe Storage Bag for $9 + free shipping w/ $25",
@@ -2560,7 +2723,7 @@
    ],
    "score": 0,
    "id": "fNTUyMS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Haul New Year New You Sale for Deals from $1.42 + free shipping w/ $25",
@@ -2575,7 +2738,7 @@
    ],
    "score": 0,
    "id": "fMjM1My5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Google Fitbit Air Screenless Fitness & Health Tracker for $90 + free shipping",
@@ -2590,7 +2753,7 @@
    ],
    "score": 0,
    "id": "fNTUxOS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 10
   },
   {
@@ -2606,7 +2769,7 @@
    ],
    "score": 0,
    "id": "f1NTE4Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 6oz Chicken Flavor Stuffing Mix $0.66",
@@ -2621,7 +2784,7 @@
    ],
    "score": 0,
    "id": "fMDlTSFAxOUQ4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Workpro 3-in-1 Staple Gun Kit with 1500 Staples $9.99",
@@ -2636,7 +2799,7 @@
    ],
    "score": 0,
    "id": "f4MjQ1NTg0ODQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tecknet 4800 DPI Ergonomic 2.4GHz Wireless Bluetooth Mouse with USB-A Receiver $12.99",
@@ -2651,7 +2814,7 @@
    ],
    "score": 0,
    "id": "fMEdSNVdLVzlG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ozark Trail Compact Portable Camp Chair with Integrated Cup Holder $6.97",
@@ -2666,7 +2829,7 @@
    ],
    "score": 0,
    "id": "fM3MDM5MDg1MA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Anker Bio-Nylon USB-C to Lighting Cable (10ft) $8.99",
@@ -2681,7 +2844,7 @@
    ],
    "score": 0,
    "id": "fctY2FibGUtMw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Logitech 13\" Flip Folio Stowable Compact Keyboard Case $119.00",
@@ -2696,7 +2859,7 @@
    ],
    "score": 0,
    "id": "fMEZLRzhHOE5O",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Refurb Apple AirPods 3 for $53 + free shipping",
@@ -2711,7 +2874,7 @@
    ],
    "score": 0,
    "id": "fgzMzMuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Klein Tools MODbox Portable Foldable Work Table $99.98",
@@ -2726,7 +2889,7 @@
    ],
    "score": 0,
    "id": "fMERXMjUyMVhR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "SupplyCooler Master PCIe 5.1 MWE Gold 850 V3 Power Supply with 2x6 Cable $68.27",
@@ -2741,7 +2904,7 @@
    ],
    "score": 0,
    "id": "fMEQ2OFZIOERS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kodak Slide N Scan Max 22MP Film & Slide Scanner for $210 + free shipping",
@@ -2756,7 +2919,7 @@
    ],
    "score": 0,
    "id": "fNTQ1NC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JBL Flip 7 Portable Bluetooth Speaker $69.97",
@@ -2771,7 +2934,7 @@
    ],
    "score": 0,
    "id": "ftcG9ydGFibGU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jogrytece 4-in-1 5ft USB-C Multi-Charging Cable $4.75",
@@ -2786,7 +2949,7 @@
    ],
    "score": 0,
    "id": "fMEZHQ1FQWjky",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "HawkSeek 5-Mode 10\" Double-D Waterproof Coil Metal Detector $64.99",
@@ -2801,7 +2964,7 @@
    ],
    "score": 0,
    "id": "fMEdLRlhCSEo2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bosch Profactor 18V 12\" Dual-Bevel Miter Saw $329.00",
@@ -2816,7 +2979,7 @@
    ],
    "score": 0,
    "id": "fMEJNRjhYTk4x",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Uineer Tri-Mode USB-A Bluetooth Wireless Mouse $10.99",
@@ -2831,7 +2994,7 @@
    ],
    "score": 0,
    "id": "fMEdGTjhaNVQ4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dewalt 20V MAX Cordless Drill & Impact Driver with 2x Batteries $115.95",
@@ -2846,7 +3009,7 @@
    ],
    "score": 0,
    "id": "fMDBJSjBBTFlT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jaszdot 32\" Touch Screen Kiosk for $769 + free shipping",
@@ -2861,7 +3024,7 @@
    ],
    "score": 0,
    "id": "fyMTQ5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hiuih 2-in-1 4000mAh Magnetic Electric Hand Warmers $9.79",
@@ -2876,7 +3039,7 @@
    ],
    "score": 0,
    "id": "fMEhGNkg0NU1Z",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bose QuietComfort Wireless Bluetooth Noise Cancelling Over-Ear Headphones for $167 + free shipping",
@@ -2891,7 +3054,7 @@
    ],
    "score": 0,
    "id": "fNTQyMC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 53
   },
   {
@@ -2907,7 +3070,7 @@
    ],
    "score": 0,
    "id": "fMEZTMVFDRkxT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "WiiM Amp Streaming Amplifier w/ HDMI ARC for $263 + free shipping",
@@ -2922,7 +3085,7 @@
    ],
    "score": 0,
    "id": "f1NDAyLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 20
   },
   {
@@ -2939,7 +3102,7 @@
    ],
    "score": 0,
    "id": "fMEhGV05IWlpC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lecoolife 16-in-1 Indoor Smart Display Air Quality Monitor (CO2, TVOC, HCHO, More) $19.99",
@@ -2955,7 +3118,7 @@
    ],
    "score": 0,
    "id": "fMEg4V1hZWTJQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "InkSonic F1080 14\" DTF Printer for $2,483 + free shipping",
@@ -2970,7 +3133,7 @@
    ],
    "score": 0,
    "id": "fNTQwMS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gihen 10.15oz Car & Home Multi-Purpose Foam Cleaner Spray (2-Pack) $6.99",
@@ -2985,7 +3148,7 @@
    ],
    "score": 0,
    "id": "fMEg0NUZWWU1K",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Sinceholy AA 3600mWh Rechargeable Lithium Batteries (12-Pack) with Charger $23.99",
@@ -3001,7 +3164,7 @@
    ],
    "score": 0,
    "id": "fMEQ3MzFOM0dY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Cursor Fitness 350lbs Compact Portable Incline Walking Pad Treadmill $84.99",
@@ -3016,7 +3179,7 @@
    ],
    "score": 0,
    "id": "fMEhSVDZaUzRN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Aoioploa Clip-on Automatic Flying Feather Bird Cat Toy $11.99",
@@ -3031,7 +3194,7 @@
    ],
    "score": 0,
    "id": "fMEZQODFKU1BS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "2500A 12V Portable Jump Starter for up to 8L Gas or 6L Diesel Engines for $24 + free shipping w/ Prime",
@@ -3046,22 +3209,7 @@
    ],
    "score": 0,
    "id": "fNTM4Mi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Lenox 1-1/8-Inch Bi-Metal Speed Slot Hole Saw for $4 + free shipping w/ Prime",
-   "price": 4.48,
-   "was": null,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/products/Lenox/Lenox-1-1-8-Inch-Bi-Metal-Speed-Slot-Hole-Saw/576017.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T14:34:31.000Z",
-   "cats": [
-    "tools"
-   ],
-   "score": 0,
-   "id": "fYwMTcuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Eumadove Anti-Fingerprint Shockproof iPhone 18 pro/17 pro Case $2.99",
@@ -3076,7 +3224,7 @@
    ],
    "score": 0,
    "id": "fMEZIUFE2TEI2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Avhrit 6\" Cordless Car Buffer Polisher Kit with 2x 2000mAh Batteries $34.49",
@@ -3091,7 +3239,7 @@
    ],
    "score": 0,
    "id": "fMEJCUVhGUlAx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vipdream Wireless Bluetooth Headset with Single-Ear Design Microphone $17.99",
@@ -3106,7 +3254,7 @@
    ],
    "score": 0,
    "id": "fMEhIOURCNjU4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Akofun DC Motor Low Profile Ceiling Fan Light (White) $39.99",
@@ -3121,7 +3269,7 @@
    ],
    "score": 0,
    "id": "fMEdMN1hUUTlL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gyroor G13 250W Motor 176lbs 7.75mph All-Terrain Off-Road Hoverboard $69.99",
@@ -3136,7 +3284,7 @@
    ],
    "score": 0,
    "id": "fMEY5UzhZSlY4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Padulum 4000A Portable Jump Starter and Air Compressor with 150PSI Auto-Shutoff Tire Inflator $35.99",
@@ -3151,7 +3299,7 @@
    ],
    "score": 0,
    "id": "fMEdXR1JLSE5Z",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Amazon Grocery 64oz Ruby Red Grapefruit Juice Cocktail $1.95",
@@ -3167,7 +3315,7 @@
    ],
    "score": 0,
    "id": "fMDlTTjFDSlpI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Talix 125W 12800mAh Portable Power Bank with 240W USB-C Cable $18",
@@ -3182,7 +3330,7 @@
    ],
    "score": 0,
    "id": "fMEdDNU1DSDJN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "TG90 10,000mAh Ultra-Slim Mini Magnetic Power Bank $21.99",
@@ -3197,7 +3345,7 @@
    ],
    "score": 0,
    "id": "fMEgyOTVGOVNa",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Deglasers 100' Self Leveling Green Cross Line Laser Level w/ Tripod & Battery $19.99",
@@ -3212,7 +3360,7 @@
    ],
    "score": 0,
    "id": "fMENZM1ZQNkdX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lowe's Back Aisle Closeout Event: Up to 75% off + free shipping w/ $25",
@@ -3227,7 +3375,7 @@
    ],
    "score": 0,
    "id": "fNTMxNy5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Logitech G305 Lightspeed Wireless Gaming Mouse for $27 + free shipping w/ Prime",
@@ -3242,7 +3390,7 @@
    ],
    "score": 0,
    "id": "fwMjExLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 32
   },
   {
@@ -3258,7 +3406,7 @@
    ],
    "score": 0,
    "id": "fMEhDTkI2RzdW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gbytsd 20.3oz 7-in-1 Stainless Steel Electric Milk Frother and Steamer $42.49",
@@ -3273,7 +3421,7 @@
    ],
    "score": 0,
    "id": "fMEg5Ulo3WFRZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Foldable Solar Charging Panel w/ Type-C & USB Output for $28 + free shipping",
@@ -3288,7 +3436,7 @@
    ],
    "score": 0,
    "id": "fUyOTcuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Microsoft Office 2024 Professional Lifetime License (3-PCs, Windows, Digital Delivery) $16.00",
@@ -3303,7 +3451,7 @@
    ],
    "score": 0,
    "id": "f2ZXJ5LTNwYy8",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Sorda 100W Peak Power Wireless Speaker &  Karaoke Machine with Loud Stereo Sound $74.99",
@@ -3318,7 +3466,7 @@
    ],
    "score": 0,
    "id": "fMEdUOTI2TEQ3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Google Nest Smart Programmable Wi-Fi Thermostat for $76 + free shipping",
@@ -3333,7 +3481,7 @@
    ],
    "score": 0,
    "id": "f1MjgxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Moukabal Stainless Steel Rotating Drain Sponge Holder $9.99",
@@ -3348,7 +3496,7 @@
    ],
    "score": 0,
    "id": "fMEcxWU1CWDZT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "X-Sense 10-Year Battery Combination Smoke & Carbon Monoxide Alarm Detector for $36 + free shipping",
@@ -3364,7 +3512,7 @@
    ],
    "score": 0,
    "id": "fMjY1NC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "The Wall Street Journal Sale: $2/Week for 12-Months Digital Subscription",
@@ -3379,7 +3527,7 @@
    ],
    "score": 0,
    "id": "f0xMjM0ODYxNg",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vantrue Power JS3 3,250A 160-PSI Jump Starter and Air Compressor for $125 + free shipping",
@@ -3394,7 +3542,7 @@
    ],
    "score": 0,
    "id": "fNTI0Ni5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 50
   },
   {
@@ -3410,7 +3558,7 @@
    ],
    "score": 0,
    "id": "fwOTA4Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 55
   },
   {
@@ -3427,7 +3575,7 @@
    ],
    "score": 0,
    "id": "f1MjQxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Prime Video Digital Deals Week for From $1.99/mo. for 2 Months",
@@ -3442,7 +3590,7 @@
    ],
    "score": 0,
    "id": "fNTIyMi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vamvo 1080p Mini Projector with WiFi and Bluetooth for $60 + free shipping",
@@ -3457,7 +3605,7 @@
    ],
    "score": 0,
    "id": "fEwMjQuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 70
   },
   {
@@ -3473,7 +3621,7 @@
    ],
    "score": 0,
    "id": "fNTE4NS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Razer DeathAdder V3 HyperSpeed Ergonomic Lightweight Wireless Gaming Mouse $59.99",
@@ -3488,7 +3636,7 @@
    ],
    "score": 0,
    "id": "fMEQ0UkY1NVFL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vamvo Portable 1080P Mini Projector w/ WiFi, HDMI, & USB for $76 + free shipping",
@@ -3503,7 +3651,7 @@
    ],
    "score": 0,
    "id": "fxMDM5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 5
   },
   {
@@ -3519,7 +3667,7 @@
    ],
    "score": 0,
    "id": "fNTE3My5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 62
   },
   {
@@ -3535,7 +3683,7 @@
    ],
    "score": 0,
    "id": "fMEdRR1RXWUpN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Heat Storm HS-1500-PHX-WIFI Wall Mounted Infrared Heater $99.99",
@@ -3551,7 +3699,7 @@
    ],
    "score": 0,
    "id": "fMDdKWFJXSjhE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Progresso Classic Gluten Free Chicken Broth (32oz) $0.95",
@@ -3566,7 +3714,7 @@
    ],
    "score": 0,
    "id": "fMDFGQlczVU5B",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Philips Hue Play Gradient 55\" Multicolor LED Smart TV Light Strip $69.99",
@@ -3582,7 +3730,7 @@
    ],
    "score": 0,
    "id": "fdC1zdHJpcC0x",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Meoky 24oz 2-in-1 Locking Lid Slim Insulated Water Bottle $9.99",
@@ -3598,7 +3746,7 @@
    ],
    "score": 0,
    "id": "fMEhITFdLRlk2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Talix 240W 3.94' Retractable USB-C to USB-C Cable $5.49",
@@ -3613,7 +3761,7 @@
    ],
    "score": 0,
    "id": "fMEdDNks5Qlc5",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ecovacs Deebot X12 Omnicyclone 22,000Pa Robot Vacuum & Mop $748.99",
@@ -3629,7 +3777,7 @@
    ],
    "score": 0,
    "id": "fMEhCQlBNWkta",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JBL Flip 7 Portable Waterproof Speaker for $70 + free shipping w/ Prime",
@@ -3644,7 +3792,7 @@
    ],
    "score": 0,
    "id": "fU5ODQuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "XHJBaby 13oz Rechargeable Stainless Steel Self Stirring Coffee Mug $14.99",
@@ -3659,7 +3807,7 @@
    ],
    "score": 0,
    "id": "fMEJSVkRTQlBZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ghirardelli Premium Chocolate Assortment Squares 5.3-oz. Bag for 3 for $16 + free shipping w/ Prime",
@@ -3674,7 +3822,7 @@
    ],
    "score": 0,
    "id": "fUxNTEuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bridika 3-Heat Levels 3000mAh Rechargeable Heated Gloves $23.99",
@@ -3689,7 +3837,7 @@
    ],
    "score": 0,
    "id": "fMEg4U0oxUEhU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Samsung 27\" Odyssey G51F Series 1440p 180Hz Gaming Monitor $139.99",
@@ -3704,7 +3852,7 @@
    ],
    "score": 0,
    "id": "fMEdMVjlQTUw0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Nespresso Original Mixed Roast Coffee Pods Variety Pack (50-Count) $25.30",
@@ -3720,7 +3868,7 @@
    ],
    "score": 0,
    "id": "fMDdaVEQxTjJI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Govee S14 Bulb 96' 30-LED Outdoor String Lights (2-Pack) $69.99",
@@ -3735,7 +3883,7 @@
    ],
    "score": 0,
    "id": "fMEYyMVNWRjlS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Graco Cradle Me 4-in-1 Baby Carrier (Black Onyx) $44.51",
@@ -3751,7 +3899,7 @@
    ],
    "score": 0,
    "id": "fY2Fycmllci0x",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Better Than Bouillon 8oz Seasoned Vegetable Base (8-Pack) $14.79",
@@ -3766,7 +3914,7 @@
    ],
    "score": 0,
    "id": "fMERUVzgxUTNX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Duck Brand Anti-Fatigue Rectangular Shop Mat for $7.40 + free shipping w/ $35",
@@ -3781,7 +3929,7 @@
    ],
    "score": 0,
    "id": "fNTA5Ni5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Brightever 2700K 850-Lumen Dimmable LED Light Bulbs (6-Pack) $9.91",
@@ -3796,7 +3944,7 @@
    ],
    "score": 0,
    "id": "fMEYzSko5QzZO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LEGO Pokemon Smart Play: Jigglypuff Concert Building Toy (72159, 88-Pieces) $11.99",
@@ -3811,7 +3959,7 @@
    ],
    "score": 0,
    "id": "fMEcyU1NHSjFa",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple iPhone 18 Pro Silicone Case with MagSafe $18.27",
@@ -3826,7 +3974,7 @@
    ],
    "score": 0,
    "id": "fMEhKQjVEV1BC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jif Creamy 16oz Peanut Butter (6-Pack) $8.02",
@@ -3841,7 +3989,7 @@
    ],
    "score": 0,
    "id": "fMEZaRFdHRFNU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kodak Slide N Scan Max 35mm Film & Negative Scanner with 7\" Screen $164.99",
@@ -3856,114 +4004,7 @@
    ],
    "score": 0,
    "id": "fMEIzRjZLSkoy",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Still Time to Get Healthcare Coverage for up to 60% off + $149 bonus",
-   "price": 149,
-   "was": null,
-   "store": "WeShare Health",
-   "url": "https://www.dealnews.com/Still-Time-to-Get-Healthcare-Coverage-for-up-to-60-off-149-bonus/22532997.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T05:01:00.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "fI5OTcuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Edifier MR3 Hi-Res Bluetooth Powered Studio Monitor Speakers for $100 + free shipping w/ Prime",
-   "price": 100,
-   "was": null,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/products/Edifier/Edifier-MR3-Hi-Res-Bluetooth-Powered-Studio-Monitor-Speakers/575821.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T01:53:03.000Z",
-   "cats": [
-    "tech"
-   ],
-   "score": 0,
-   "id": "fNTgyMS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Worx LeafPro Leaf Collection System for $30 + free shipping",
-   "price": 30,
-   "was": null,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/products/Worx-Tools/Worx-Leaf-Pro-Leaf-Collection-System/575812.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T01:40:13.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "fNTgxMi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Hisense VoyageBoom Portable Bluetooth Speaker for $200 + free shipping",
-   "price": 200,
-   "was": null,
-   "store": "Best Buy",
-   "url": "https://www.dealnews.com/products/Hisense/Hisense-Voyage-Boom-Portable-Bluetooth-Speaker/575805.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T01:27:22.000Z",
-   "cats": [
-    "tech"
-   ],
-   "score": 0,
-   "id": "fU4MDUuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Hisense M7 50M7SR 50\" 4K UHD Smart Roku TV for $200 + free shipping",
-   "price": 200,
-   "was": null,
-   "store": "Best Buy",
-   "url": "https://www.dealnews.com/products/Hisense/Hisense-M7-50-M7-SR-50-4-K-UHD-Smart-Roku-TV/575797.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T01:15:22.000Z",
-   "cats": [
-    "tech"
-   ],
-   "score": 0,
-   "id": "f1Nzk3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Audio-Technica Fully Automatic Belt-Drive Stereo Record Player w/ Bluetooth for $219 + free shipping",
-   "price": 219,
-   "was": 259,
-   "store": "Guitar Center",
-   "url": "https://www.dealnews.com/products/Audio-Technica/Audio-Technica-Fully-Automatic-Belt-Drive-Stereo-Record-Player-w-Bluetooth/575776.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T00:48:23.000Z",
-   "cats": [
-    "tech"
-   ],
-   "score": 0,
-   "id": "fNTc3Ni5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
-   "pct_off": 15
-  },
-  {
-   "title": "Insignia 20W Travel Adapter for $10 + free shipping",
-   "price": 9.99,
-   "was": null,
-   "store": "Best Buy",
-   "url": "https://www.dealnews.com/products/Insignia/Insignia-20-W-Travel-Adapter/575796.html",
-   "src": "DealNews",
-   "posted": "2026-12-24T00:32:04.000Z",
-   "cats": [
-    "tech",
-    "travel"
-   ],
-   "score": 0,
-   "id": "f1Nzk2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for $135 + free shipping",
@@ -3978,7 +4019,7 @@
    ],
    "score": 0,
    "id": "f1NzIzLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Icepure Under Sink Reverse Osmosis Tankless Water Filter $143.99",
@@ -3994,7 +4035,7 @@
    ],
    "score": 0,
    "id": "fMEhCUFdSN1FZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tecknet Magnetic Golf Cart Phone Holder with 360-Degree Rotation $11.99",
@@ -4010,7 +4051,7 @@
    ],
    "score": 0,
    "id": "fMEg4WVlHWk43",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Samsung Galaxy Tab S10 FE 128GB Android Tablet for $350 + free shipping",
@@ -4025,7 +4066,7 @@
    ],
    "score": 0,
    "id": "fzNTEyLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 36
   },
   {
@@ -4041,7 +4082,7 @@
    ],
    "score": 0,
    "id": "fMERZSkw2MzVE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Anker 100W 3-Port GaN Ultra-Compact USB-C Charger with Smart Display $45.99",
@@ -4056,7 +4097,7 @@
    ],
    "score": 0,
    "id": "fMEZCOEZTQkpT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "French's Products 12oz Honey Mustard Dipping Sauce $1.79",
@@ -4071,7 +4112,7 @@
    ],
    "score": 0,
    "id": "fMDdCVEhCSFdL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lamtto RC38 2-in-1 Baby Car Camera & Wireless Apple CarPlay Adapter $69.99",
@@ -4087,7 +4128,7 @@
    ],
    "score": 0,
    "id": "fMEg4WkhUMkRH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "AstroAI L7 Portable Tire Inflator for $23 + free shipping w/ Prime",
@@ -4102,7 +4143,7 @@
    ],
    "score": 0,
    "id": "f0NzA3Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Adam's Polishes 128oz Professional All in One Wheel & Tire Cleaner $26.77",
@@ -4118,7 +4159,7 @@
    ],
    "score": 0,
    "id": "fMDdYN0gyTjQ4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "BlueDriver Pro Bluetooth OBD2 Scanner for $68 + free shipping",
@@ -4134,8 +4175,24 @@
    ],
    "score": 0,
    "id": "fNTcwMi5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 28
+  },
+  {
+   "title": "Insta360 Link 2 Pro 4K Webcam w/ AI Tracking for $200 + free shipping",
+   "price": 200,
+   "was": 250,
+   "store": "Amazon",
+   "url": "https://www.dealnews.com/products/Insta360-Link-2-Pro-4-K-Webcam-w-AI-Tracking/575701.html",
+   "src": "DealNews",
+   "posted": "2026-12-23T19:48:52.000Z",
+   "cats": [
+    "tech"
+   ],
+   "score": 0,
+   "id": "fNTcwMS5odG1s",
+   "checked": "2026-12-25T06:12:53.173Z",
+   "pct_off": 20
   },
   {
    "title": "Guttylief Lumbar Support Pillow for Car with Headrest $26.37",
@@ -4151,7 +4208,7 @@
    ],
    "score": 0,
    "id": "fMEZXNDlCVjhK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Redtiger F77 V2 Dual 4K 256GB Dash Cam for $230 + free shipping",
@@ -4166,7 +4223,7 @@
    ],
    "score": 0,
    "id": "f1Njk1Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Steelite 42-in-1 Electric Precision Screwdriver Kit with Magnetic Workpad (52-Pieces) $18.99",
@@ -4181,7 +4238,7 @@
    ],
    "score": 0,
    "id": "fMEczWDU4QlA4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "FunWater Inflatable Stand Up Beginner Paddle Board $75.99",
@@ -4196,7 +4253,7 @@
    ],
    "score": 0,
    "id": "fMDlaMlhHR1ZU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Irwin 10\" Quick-Lift Multifunctional Construction Jacks (2-Pack, Up to 330lbs) $127.57",
@@ -4211,7 +4268,7 @@
    ],
    "score": 0,
    "id": "fMERKQ0ZZOTdX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Comzler 4400mAh Rechargeable Wall Scones with Touch & Remote Control (2-Pack) $16.99",
@@ -4226,7 +4283,7 @@
    ],
    "score": 0,
    "id": "fMERITlkzR01Z",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Advinski 100' 3/4 Non-Expanding Kink-Free Flexible Garden Hose w/ Multi-functional Nozzle $34.99",
@@ -4241,7 +4298,7 @@
    ],
    "score": 0,
    "id": "fMEhGODZNS0ND",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "PrunePro 8.2\" Stainless Steel Lightweight Pruning Shears $8.99",
@@ -4256,7 +4313,7 @@
    ],
    "score": 0,
    "id": "fMEROVzFRQk1R",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Semaxe Cotton Bathroom Hand Towels with Hanging Loops $17.99",
@@ -4271,7 +4328,7 @@
    ],
    "score": 0,
    "id": "fMDdHWE0zNFc0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Semaxe Cotton Bath Towel Set with Hanging Loops (8-Pieces) $33.99",
@@ -4286,7 +4343,7 @@
    ],
    "score": 0,
    "id": "fMDdZMldRMVYx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Omezizy 4\"x6\" Bluetooth Thermal Shipping Label Printer with Built-in Bin $54.99",
@@ -4302,7 +4359,7 @@
    ],
    "score": 0,
    "id": "fMEJXUVlKV0ZH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gripzon Durable Moving Bags (6-Pack) with Zippers $21.59",
@@ -4317,7 +4374,7 @@
    ],
    "score": 0,
    "id": "fMERQUURCMTlT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Acer 5-in-1 Out Low Latency HDMI 2.1 Switch with Remote $41.99",
@@ -4332,7 +4389,7 @@
    ],
    "score": 0,
    "id": "fMEhQSlBCUk5R",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Reolink Solar 2K Color Night Vision Floodlight Wireless Security Camera (2-Pack) $169.97",
@@ -4348,7 +4405,7 @@
    ],
    "score": 0,
    "id": "fMEcyOTIxNzQy",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Aceknife 6\" German Steel Boning Knife with Sheath $15.59",
@@ -4363,7 +4420,7 @@
    ],
    "score": 0,
    "id": "fMEREWFpNRzNW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple Watch SE 3 GPS 40mm Smartwatch W/ Heart Rate Monitor $179.00",
@@ -4378,7 +4435,7 @@
    ],
    "score": 0,
    "id": "fMEhKOVpOUktU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Enlik 2-in-1 Dual USB Support Wireless CarPlay Adapter $19.99",
@@ -4394,7 +4451,7 @@
    ],
    "score": 0,
    "id": "fMEgxSjY2OTZL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gihen 8oz Pet Odor Eliminator Spray (Cedar Scent) $6.99",
@@ -4409,7 +4466,7 @@
    ],
    "score": 0,
    "id": "fMEgzMzVYOVJO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pownym 7000A Car Battery Jump Starter (Up to 8L Gas Engines) $29.99",
@@ -4424,7 +4481,7 @@
    ],
    "score": 0,
    "id": "fMEdZN1BSTDRG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Niimbot B1 2\" 203DPI Portable Bluetooth Thermal Label Maker Machine $14.99",
@@ -4440,7 +4497,7 @@
    ],
    "score": 0,
    "id": "fMEJDVzRZTVI4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple Watch SE 3 44mm GPS with Activity Tracker $209.00",
@@ -4455,7 +4512,7 @@
    ],
    "score": 0,
    "id": "fMEhKOVNNWVhZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fed Fitness Red Light 3-Mode Rolling & Compression Heated Shiatsu Foot Massager $139.99",
@@ -4470,7 +4527,7 @@
    ],
    "score": 0,
    "id": "fMEhEQ0RXVk1T",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Li&Lu 4K WiFi Night Vision Wearble Body Camera with 128GB Card $34.99",
@@ -4486,7 +4543,7 @@
    ],
    "score": 0,
    "id": "fMEZSTjJCNE1G",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hapbear 6' x 4' Non-Slip Shoe Friendly Large Exercise Mat $44.17",
@@ -4501,7 +4558,7 @@
    ],
    "score": 0,
    "id": "fMEhLSzg2WU1U",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple Mac Mini M6 Desktop (16GB RAM, 256GB SSD) $779 | M5 Pro $1549.99",
@@ -4516,7 +4573,7 @@
    ],
    "score": 0,
    "id": "fMEhHR0paOTJI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Polymaker Matte PLA High Speed 3D Printer Filament (1.75mm, 10kg) $76.94",
@@ -4531,7 +4588,7 @@
    ],
    "score": 0,
    "id": "fMEg1S041UzhM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Purolator PurolatorTECH Spin-On Oil Filter for $2 + free shipping w/ Prime",
@@ -4547,7 +4604,7 @@
    ],
    "score": 0,
    "id": "fyODk2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Typhur Sync Gold Gen2 WiFi Bluetooth Wireless Meat Thermometer (6-Sensors) $24.99",
@@ -4563,7 +4620,7 @@
    ],
    "score": 0,
    "id": "fMEZQUVRXS05C",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Apple MacBook Neo 13\" A18 Pro 2408x1506 Laptop (8GB/256GB) $629",
@@ -4578,7 +4635,7 @@
    ],
    "score": 0,
    "id": "fMEdSNkZIR1hY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Smiseacow 15.6\" 1080p Dual Monitor USB-C Laptop Screen Extender $84.49",
@@ -4593,7 +4650,7 @@
    ],
    "score": 0,
    "id": "fMEdZRENGV1FM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Novilla AiryFlow Graphene 14\" Cooling Memory Foam Mattress for $463 + free shipping",
@@ -4608,7 +4665,7 @@
    ],
    "score": 0,
    "id": "fyODMyLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 23
   },
   {
@@ -4624,7 +4681,7 @@
    ],
    "score": 0,
    "id": "fMEQzSjlLVzhG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Seesii 3-in-1 21V 150PSI 20000Pa Cordless Tire Inflator and Car Vacuum Cleaner Kit $32.99",
@@ -4640,7 +4697,7 @@
    ],
    "score": 0,
    "id": "fMEZMMkxTWTND",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pawtners 15L Spill Proof Stainless Steel Dog Water Bowl w/ Slow Drinking Floating Disk $29.99",
@@ -4655,7 +4712,7 @@
    ],
    "score": 0,
    "id": "fMEgySERSMUZE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Viper 2-Way Remote Start System w/ Geek Squad Installation for $330 + free shipping",
@@ -4670,7 +4727,7 @@
    ],
    "score": 0,
    "id": "fI3OTEuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Noahlink 4MP Solar Powered Wireless Home Security Camera System (4-Camera) $149.99",
@@ -4686,7 +4743,7 @@
    ],
    "score": 0,
    "id": "fMEhENks2TlJC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Katerk 3.7V 2000mAh USB-C Rechargeable Cordless Hot Glue Gun with 15 Glue Sticks $12.99",
@@ -4702,7 +4759,7 @@
    ],
    "score": 0,
    "id": "fMEdTVktSQlNU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "RK Royal Kludge M03 6000 DPI 48g Lightweight Rechargeable Wireless Gaming Mouse $19.99",
@@ -4717,7 +4774,7 @@
    ],
    "score": 0,
    "id": "fMEczN0pETlhQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fanttik Flip G10 Nano HomeCare Cordless Electric Spin Scrubber $29.99",
@@ -4732,7 +4789,7 @@
    ],
    "score": 0,
    "id": "fMEc2QlNXWlA4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Vazyro 8 x 1-1/4\" Self Drilling Heavy Duty Drywall Anchors and Screws Kit (120-Pieces) $5.99",
@@ -4747,7 +4804,7 @@
    ],
    "score": 0,
    "id": "fMEhCUThUSzlI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fyallaso 4 Heat Levels Electric Rechargeable Hand Warmer w/ LED Display (2-Pack) $6.99",
@@ -4762,7 +4819,22 @@
    ],
    "score": 0,
    "id": "fMEhENjJWVDE0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
+  },
+  {
+   "title": "Nelko Mini Printer for Smartphone & Label Printer 2-in-1 Sticker Printer for $21 + free shipping w/ Prime",
+   "price": 21,
+   "was": null,
+   "store": "Amazon",
+   "url": "https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html",
+   "src": "DealNews",
+   "posted": "2026-12-23T13:17:54.000Z",
+   "cats": [
+    "tech"
+   ],
+   "score": 0,
+   "id": "f5NTY2Lmh0bWw",
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Google Fitbit Air Active Bundle: Fitbit Air + Large Active Band $89",
@@ -4777,7 +4849,7 @@
    ],
    "score": 0,
    "id": "fyODMyMTgwNTM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Arctic King 4.5 cu ft Stainless Steel Two Door Compact Refrigerator $148.00",
@@ -4792,7 +4864,7 @@
    ],
    "score": 0,
    "id": "fgyNTQ1NzI4NA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lowe's December Deal Drops: Up to 67% off + free shipping w/ $25",
@@ -4807,7 +4879,7 @@
    ],
    "score": 0,
    "id": "fMjcxMy5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z",
+   "checked": "2026-12-25T06:12:53.173Z",
    "pct_off": 80
   },
   {
@@ -4823,7 +4895,7 @@
    ],
    "score": 0,
    "id": "fMEZYNFM0NkY4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hexgears Immersion A3 2.4GHz Wireless Mechanical Keyboard $42.19",
@@ -4838,7 +4910,7 @@
    ],
    "score": 0,
    "id": "fMEQ5ODVNR1dW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Jercoda 300-LED Outdoor 50,000lm Solar Street Lights (2-Pack) $38.49",
@@ -4853,7 +4925,7 @@
    ],
    "score": 0,
    "id": "fMEZRSFA1TDlN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "RealPlay 3-in-1 Stick Darts (7-Pieces) & Indoor Target Game Set $10.98",
@@ -4868,7 +4940,7 @@
    ],
    "score": 0,
    "id": "f2ODAwNTc2NTY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JandCase Motion Senor Automatic Night Light (2-Pack) $4.59",
@@ -4884,7 +4956,7 @@
    ],
    "score": 0,
    "id": "fMEROSEJXNUNN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Mother Earth 64oz Organic Apple Cider Vinegar $13.12",
@@ -4899,7 +4971,7 @@
    ],
    "score": 0,
    "id": "fMDdaV0JLVlBU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Augwind Pet Grooming & Bath Supplies (6-Pieces) $3.98",
@@ -4914,7 +4986,7 @@
    ],
    "score": 0,
    "id": "fMERHMlc5SkhW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Nulas Deep-Carbonized Bamboo Cutting Board (3-Set, Different Sizes) with Stand $16.99",
@@ -4929,7 +5001,7 @@
    ],
    "score": 0,
    "id": "fMEhCUTNLOTI3",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LEGO Botanicals Cosmos Flowers Building Toy (171-Pieces) $7.82",
@@ -4944,7 +5016,7 @@
    ],
    "score": 0,
    "id": "f2ODIwNjEwOTI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fanttik F2 Master 5-Speed Mini Cordless Rotary Tool & Engraving Pen $26.99",
@@ -4959,7 +5031,7 @@
    ],
    "score": 0,
    "id": "fMEc3WTJQTERW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lay's 8oz Classic Potato Chips $2.50",
@@ -4974,7 +5046,7 @@
    ],
    "score": 0,
    "id": "fvMzMyODIzMDM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Breville BES870XL 1600W 120V Barista Express Espresso Machine $469.99",
@@ -4989,7 +5061,7 @@
    ],
    "score": 0,
    "id": "fMDBDSDlRV09V",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "AOC BT 5.4 IP65 Waterproof Portable Bluetooth Speaker (30-Hour Playtime) $14.99",
@@ -5004,7 +5076,7 @@
    ],
    "score": 0,
    "id": "fMEhKN1kyM1pD",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Garmin Instinct 3 50mm Solar Rugged GPS Smartwatch $249.99",
@@ -5019,7 +5091,7 @@
    ],
    "score": 0,
    "id": "fMERTQzQ3SDla",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LEGO City Fries Food Truck Building Set (60488, 216-Pieces) $15.95",
@@ -5035,7 +5107,7 @@
    ],
    "score": 0,
    "id": "fwOTYxNTI0MDk",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Brightever 68-LED 1800mAh Motion Sensor Under Cabinet Lights (3-Pack) $13.49",
@@ -5050,7 +5122,7 @@
    ],
    "score": 0,
    "id": "fMENSRFdZNDJQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Purolator TL14612 PurolatorTECH Spin On Oil Filter $1.78",
@@ -5066,7 +5138,7 @@
    ],
    "score": 0,
    "id": "fMDFMRlg4UU00",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Acer Universal Dock U33 Triple Display Docking Station $99.77",
@@ -5081,7 +5153,7 @@
    ],
    "score": 0,
    "id": "fMEdUTVhHWjZH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Garmin inReach Two-Way Messenger Satellite Communicator $199.99",
@@ -5096,7 +5168,7 @@
    ],
    "score": 0,
    "id": "fMEJGQlpSNEtX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Joseph Joseph Cupboard Store Self Adhesive Wall Mount Storage Organizer (4-Pack) $7.00",
@@ -5111,7 +5183,7 @@
    ],
    "score": 0,
    "id": "fMDdSOFZXMkNU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Nongshim 4.58oz Shin Ramyun Black with Premium Beef Broth (10-Pack) $19.86",
@@ -5126,7 +5198,7 @@
    ],
    "score": 0,
    "id": "fMDE3SVJaTEtR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Chamberlain myQ Secure View 3-in-1 2K HDR Camera Smart Lock with Rechargeable Battery $169.99",
@@ -5142,7 +5214,7 @@
    ],
    "score": 0,
    "id": "fMEgxMjJXRFA4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bomves Dual Speed Cordless Electric Spin Scrubber Kit $19.99",
@@ -5157,7 +5229,7 @@
    ],
    "score": 0,
    "id": "fMEI3UlNWODk0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pro-Lift B-S12D 12-Ton Hydraulic Bottle Jack for $15 + free shipping w/ Prime",
@@ -5172,7 +5244,7 @@
    ],
    "score": 0,
    "id": "fwMjg5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Walmart Automotive Clearance: Up to 65% off + free shipping w/ $35",
@@ -5187,7 +5259,7 @@
    ],
    "score": 0,
    "id": "fMDM2MC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Talix Zeta 23,450mAh 3-Port USB 240W Smart Display Laptop Power Bank $84.99",
@@ -5202,7 +5274,7 @@
    ],
    "score": 0,
    "id": "fMEhEWjZHVlpY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Little Giant Megalite M18 Telescoping Multi-Position Aluminum Ladder (300lb Capacity) $179.99",
@@ -5218,7 +5290,7 @@
    ],
    "score": 0,
    "id": "fyMDEwNTQ4NTc",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Leonc 65\" 1800 lumens 16M Colors RGB+CCT Smart Floor Lamp w/ Remote & App $39.99",
@@ -5233,7 +5305,7 @@
    ],
    "score": 0,
    "id": "fMERZRjRaS0RI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Polar Seltzer Citrus 12oz Carbonated Water Variety Pack (54-Count) $21.06",
@@ -5248,7 +5320,7 @@
    ],
    "score": 0,
    "id": "fMENLRlAxUUwy",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Petutor K2 Wireless 2-in-1 CarPlay Adapter (for iPhone & Android Auto) $21.99",
@@ -5264,7 +5336,7 @@
    ],
    "score": 0,
    "id": "fMEhUUTlZUTdY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JBL Bar 700 5.1-Channel soundbar w/ Detachable Dolby Atmos Surround Sound $499.95",
@@ -5280,7 +5352,7 @@
    ],
    "score": 0,
    "id": "fMEJWR1BQSENS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yunevora 20ft Telescoping Roof Snow Removal Rake $39.99",
@@ -5295,7 +5367,7 @@
    ],
    "score": 0,
    "id": "fMEhMUjY2NlEz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kviceo Non-conductive Outlet Spacers for Loose or Recessed Outlets (10-Pack) $5.99",
@@ -5310,7 +5382,7 @@
    ],
    "score": 0,
    "id": "fMEhUVFpWUEhO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Arm & Hammer 14oz Fridge-n-Freezer Odor Absorber Baking Soda (12-Pack) $9.75",
@@ -5326,7 +5398,7 @@
    ],
    "score": 0,
    "id": "fMDFHVE5WV1lZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "JBL Boombox 4 Waterproof Portable Bluetooth Speaker w/ Up To 34 Hours Playtime $399.95",
@@ -5341,7 +5413,7 @@
    ],
    "score": 0,
    "id": "fMEYxSDlDVFBR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Doxvin Mini Robot Magnetic Phone Stand with 3 Switchable Emoji Faces $19.99",
@@ -5357,7 +5429,7 @@
    ],
    "score": 0,
    "id": "fMEhOUDhGVkNZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "The Klipsch Detroit Portable Bluetooth Speaker with Dual 1\" tweeters and 3\" woofers $162.98",
@@ -5372,7 +5444,7 @@
    ],
    "score": 0,
    "id": "fMENKOVhKVkdM",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pizza Pack Adjustable Reusable Pizza Slice Container with 5 Microwavable Serving Trays $19.99",
@@ -5387,7 +5459,7 @@
    ],
    "score": 0,
    "id": "fMDlSMTk2WjdG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yulinkco 50' Waterproof RGB+IC Permanent Outdoor Lights with App/Remote Control $39.99",
@@ -5402,7 +5474,7 @@
    ],
    "score": 0,
    "id": "fMEhDVDNWQ1g1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Derro Rechargeble 4x 3000mAh 570lbs Electric Vacuum Suction Cup Lifter $32.99",
@@ -5417,7 +5489,7 @@
    ],
    "score": 0,
    "id": "fMEdYMVlWTlZT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Spindrift 12oz Sparkling Water Variety Pack (20-Pack) $10.17",
@@ -5432,7 +5504,7 @@
    ],
    "score": 0,
    "id": "fMDdGQ1FLWjRG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Glocusent 5W Flexible Gooseneck Clip Desk Lamp with Remote, 3 Colors & 5 Brightness $9.99",
@@ -5447,7 +5519,7 @@
    ],
    "score": 0,
    "id": "fMERXU0ZYTDlO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Iscrem Noise Cancelling Voice Control Wireless Single Ear Earbuds $10.19",
@@ -5462,7 +5534,7 @@
    ],
    "score": 0,
    "id": "fMDdDRzZUWFkx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tapo 2K 5200mAh Wireless Smart Video Doorbell w/ Night Vision $37.99",
@@ -5477,7 +5549,7 @@
    ],
    "score": 0,
    "id": "fMEY1TTc1WENW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Starbucks 32oz Refreshers Concentrate Lime Watermelon Cold Drinks $7.69",
@@ -5492,7 +5564,7 @@
    ],
    "score": 0,
    "id": "fMEZRRlNGWE1C",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Flexispot OC3 Pro 8-Level Lumbar Support Ergonomic Office Chair w/ Flip-up Arm $74.99",
@@ -5508,7 +5580,7 @@
    ],
    "score": 0,
    "id": "fMEhQRjdZTkNN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bissell 3952 TurboClean Upright Carpet Cleaner w/ Oxy Urine Eliminator $86.79",
@@ -5523,7 +5595,7 @@
    ],
    "score": 0,
    "id": "fMERHNk0yNFJS",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Logitech K400 Plus Wireless Touch Keyboard with Touchpad $24.99",
@@ -5538,7 +5610,7 @@
    ],
    "score": 0,
    "id": "fMDE0RVVRT0dL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "SKG SoleNex 3-Level Compression Portable Heated Foot Massager $65.99",
@@ -5553,7 +5625,7 @@
    ],
    "score": 0,
    "id": "fMEhIOVdIUEQ1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LG xboom Mini Dust and Water Resistant Portable Bluetooth Speaker $36.02",
@@ -5569,7 +5641,7 @@
    ],
    "score": 0,
    "id": "fMEdWMVpQM0JU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bestpresso Coffee Pods Variety Pack (6-Pack) for Nespresso Original Machines $15.96",
@@ -5585,7 +5657,7 @@
    ],
    "score": 0,
    "id": "fMDFFSUEyWVhJ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Wireless CarPlay & Android Auto AI Box for $200 + free shipping",
@@ -5600,7 +5672,7 @@
    ],
    "score": 0,
    "id": "fwMjI2Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Ansody 55W 20000mAh Portable Fast Charging Power Bank w/ Retractable Cable $29.99",
@@ -5615,7 +5687,7 @@
    ],
    "score": 0,
    "id": "fMEdUWjdMQlBY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Farberware Sharp Stainless Steel Kitchen Scissor w/ Comfortable Ergonomic Handle $5.99",
@@ -5630,7 +5702,7 @@
    ],
    "score": 0,
    "id": "fMDdCS1ZONzRE",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Desloc B200 IP54 Fingerprint Smart Lock with Touchscreen Keypad $37.99",
@@ -5645,7 +5717,7 @@
    ],
    "score": 0,
    "id": "fMEQ5SlgxWTla",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Worx Trivac 3-in-1 600 CFM Electric Leaf Blower $79.99",
@@ -5660,7 +5732,7 @@
    ],
    "score": 0,
    "id": "fMDdQR1g0U1hX",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Auriani Magnetic Metal-Shell Ring Light $10.19",
@@ -5675,7 +5747,7 @@
    ],
    "score": 0,
    "id": "fMERHTDdXRE1E",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "CyberPower Winter Sale: Select UPS System, Battery Backup, Surge Protector and more (Refurbished) from $59.99",
@@ -5691,7 +5763,7 @@
    ],
    "score": 0,
    "id": "fZS1zYXZpbmdz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Arpha T229 3-in-1 WiFi Video Smart Lock with Handle and Doorbell $77.99",
@@ -5707,7 +5779,7 @@
    ],
    "score": 0,
    "id": "fMEhRNDUxNTVT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Camrola Portable Electric Mason Jar Vacuum Sealer Kit $11.99",
@@ -5723,7 +5795,7 @@
    ],
    "score": 0,
    "id": "fMEhQS0w0UVIz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Funjeo 2-in-1 12000PSI 39.4\" Cordless Grease Gun $54.95",
@@ -5738,7 +5810,7 @@
    ],
    "score": 0,
    "id": "fMEgzNk5CN1RH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fanqiebros 800W 3-in-1 Air Circulation Desk Heater with Mug Warmer $29.99",
@@ -5753,7 +5825,7 @@
    ],
    "score": 0,
    "id": "fMEZLTVBURkNK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "LG S95TR 9.1.5 Channel Home Theater Soundbar & Wireless Rear Speakers $679.99",
@@ -5769,7 +5841,7 @@
    ],
    "score": 0,
    "id": "fMENYOUNKWTlO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "C4 16oz Performance Strawberry Blast Energy Drink (12-Pack) $14.10",
@@ -5784,7 +5856,7 @@
    ],
    "score": 0,
    "id": "fMDlGWFZROFdO",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Zhu Zhu Pets Aquarium Toy (3-Pack) $5.08",
@@ -5799,7 +5871,7 @@
    ],
    "score": 0,
    "id": "fg1ODY4NTA3Mg",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Zoravixo 0.1g/0.001oz High Precision Kitchen Scale with Percentage Mode $19.24",
@@ -5814,7 +5886,7 @@
    ],
    "score": 0,
    "id": "fMEg4MzUyVktD",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Kexmo 8.46\" Foldable Pocket Knife with 3.46\" D2 Blade & G10 Ergonomic Handle $14.99",
@@ -5829,7 +5901,7 @@
    ],
    "score": 0,
    "id": "fMEZMUDlWQjhL",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Niimbot B1 2\" Portable Thermal Label Maker Machine with Tape $15.99",
@@ -5844,7 +5916,7 @@
    ],
    "score": 0,
    "id": "fMENLWjQ2QjJC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Wavlink 4K@144Hz 1-HDMI 3-USB Port KVM Switch $25.00",
@@ -5859,7 +5931,7 @@
    ],
    "score": 0,
    "id": "fMEg5UkZLQzFN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Etoolab 20V 13\" Cordless Snow Shovel with 4.0Ah Battery, Charger $99.99",
@@ -5875,7 +5947,7 @@
    ],
    "score": 0,
    "id": "fMEg1UUhQTThG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Queker 96' RGB Color Smart Outdoor String Light $14.99",
@@ -5890,7 +5962,7 @@
    ],
    "score": 0,
    "id": "fMDlGWTJQNk1Z",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Smiseacow 15.6\" 1080p FHD Dual Laptop Screen Extender $187.18",
@@ -5905,7 +5977,7 @@
    ],
    "score": 0,
    "id": "fMEdWUzYyWlRK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bunosdias 15.6\" Digital Calendar & Picture Frame (Syncs with Google, Outlook, More) $125.99",
@@ -5920,7 +5992,7 @@
    ],
    "score": 0,
    "id": "fMEhHWTRWTFRH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Radixium Motion Sensor Wireless LED Keyhole Light $5.99",
@@ -5935,7 +6007,7 @@
    ],
    "score": 0,
    "id": "fMEY4UTVEU0o5",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Gaialoop 5in German Stainless Steel Fishing Bait Knife with Sheath $9.99",
@@ -5950,7 +6022,7 @@
    ],
    "score": 0,
    "id": "fMEhHTTlXWUhQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Minthouz 3000mAh Non-Slip Rechargeable Heated Gloves $30.09",
@@ -5965,7 +6037,7 @@
    ],
    "score": 0,
    "id": "fMEgzNVNWR0s5",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Joyroom 15W Wireless MagSafe Magnetic Car Mount Charger with Metal Arm $13.99",
@@ -5981,7 +6053,7 @@
    ],
    "score": 0,
    "id": "fMEZOQ1I4VjNI",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Degime 71\" 10000mAh Graphene Cordless Back Heating Pad $25.99",
@@ -5996,7 +6068,7 @@
    ],
    "score": 0,
    "id": "fMEhGV0MxTU44",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Yorepek Lightweight Compact Fodable Single Ski Bag with Wheels $19.99",
@@ -6011,7 +6083,7 @@
    ],
    "score": 0,
    "id": "fMEgzTlhDUlg1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Uieewaodips ANSI Z87.1 Eye Protection Unisex Safety Glasses $14.99",
@@ -6026,7 +6098,7 @@
    ],
    "score": 0,
    "id": "fMEg3MjJKUE5K",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Sanpellegrino 11.15oz Blood Orange Zero Sugar Sparkling Soda (24-Pack) $3.18",
@@ -6041,7 +6113,7 @@
    ],
    "score": 0,
    "id": "fMENEMkw0NFNU",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Finenut Silicone 2.5\" Large Round Spheres Ice Ball Mold (4-Pack) $7.99",
@@ -6056,7 +6128,7 @@
    ],
    "score": 0,
    "id": "fMEY4SDVaSzEz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Skypeace 15.6\" Smart Touch Screen Digital Calendar $109.99",
@@ -6071,7 +6143,7 @@
    ],
    "score": 0,
    "id": "fMEhHRDlCTUo4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dolpleap 3-in-1 Floor Scrub Brush Broom with 16\"- 52\" Handle $12.59",
@@ -6086,7 +6158,7 @@
    ],
    "score": 0,
    "id": "fMEZIUTI1SzJT",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Zmkhjjg Talking Flash Cards Set (224-Sight Words) $9.99",
@@ -6101,7 +6173,7 @@
    ],
    "score": 0,
    "id": "fMDlES1MyOFlY",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Fanwoli 3-in-1 30L Vacuum Travel Backpack with Built-in Pump $30.49",
@@ -6117,7 +6189,7 @@
    ],
    "score": 0,
    "id": "fMEhKVlJLUTRR",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Firstriver WiFi Smart Front Door Lock (Fingerprint, Keypad, App) with 2 Knobs $56.99",
@@ -6133,7 +6205,7 @@
    ],
    "score": 0,
    "id": "fMEdTNFQxMzY1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Superdanny 16-in-1 12-Outlets & 4 USB Port Power Strip Tower w/ 6.5' Extension Cord $14.99",
@@ -6148,7 +6220,7 @@
    ],
    "score": 0,
    "id": "fMEdMMVdHVEpG",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Atsui Cute Duck Rechargeable Silicone LED Night Light $9.49",
@@ -6164,7 +6236,7 @@
    ],
    "score": 0,
    "id": "fMEZMVjdMUDE0",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "NKTMXY Men's 4 Floating Blades Electric Foil Shavers $17.99",
@@ -6179,7 +6251,7 @@
    ],
    "score": 0,
    "id": "fMEhLTkY2WVFC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Smallrt 11-in-1 40W Pink Desk Clamp Power Strip with 6.5' Extension Cord $26.99",
@@ -6194,7 +6266,7 @@
    ],
    "score": 0,
    "id": "fMEdaVEdWM1NQ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tecknet Wireless Lightweight 2600 DPI Ergonomic Computer Mouse $5.99",
@@ -6209,7 +6281,7 @@
    ],
    "score": 0,
    "id": "fMDE1TkJUQU9X",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Wavlink 13-in-1 120Gbps 140W Thunderbolt 5 Docking Station $232.74",
@@ -6224,7 +6296,7 @@
    ],
    "score": 0,
    "id": "fMEg3OUtURlo2",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Delta Faucet 75617BL Matte Black Round High Pressure Fixed Showerhead $11.21",
@@ -6239,7 +6311,7 @@
    ],
    "score": 0,
    "id": "fQ5NTcxMzEzOA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Baseus W1 4K Magnetic Mount Indoor Window Camera $39.99",
@@ -6255,7 +6327,7 @@
    ],
    "score": 0,
    "id": "fMEhKOFNCWkoy",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Pirelli P Zero All Season 245/50R20 102V Passenger Tire for $167 + free shipping",
@@ -6270,7 +6342,7 @@
    ],
    "score": 0,
    "id": "fk4MDkuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Lisen 100W 3-Port GaN Wall Charger with 240W USB-C Cable $23.99",
@@ -6285,7 +6357,7 @@
    ],
    "score": 0,
    "id": "fMEg3U0pWWFBZ",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Bose QuietComfort Ultra 2nd Gen Spatial Noise Cancelling Wireless Headphones $299",
@@ -6300,7 +6372,7 @@
    ],
    "score": 0,
    "id": "fMEZES1IyOTNH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Launch X431 Bi-Directional OBD2 Scanner for $281 + free shipping",
@@ -6315,7 +6387,7 @@
    ],
    "score": 0,
    "id": "fk3OTQuaHRtbA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "What's Cooking Chocolate for $15 + free shipping w/ Prime",
@@ -6330,7 +6402,7 @@
    ],
    "score": 0,
    "id": "f5Nzc5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Hyleory 50\"x60\" 9-Heat Levels Electric Heated Blanket $29.99",
@@ -6345,7 +6417,7 @@
    ],
    "score": 0,
    "id": "fMEg2TjVMMk1X",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Stageek Electric Pencil Sharpener $7.29",
@@ -6360,7 +6432,7 @@
    ],
    "score": 0,
    "id": "fMERLNlRNTDYx",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Minthouz Non-Slip Durable Rechargeable Heated Gloves $26.99",
@@ -6375,7 +6447,7 @@
    ],
    "score": 0,
    "id": "fMEZDTEw0SDdH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "AMC Theatres Movie Package w/ Popcorn for 2 Voucher for $19 + instant e-voucher delivery",
@@ -6390,7 +6462,7 @@
    ],
    "score": 0,
    "id": "fOTc3NS5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Smart Automotive Fuse Tester for $14 + free shipping w/ Prime",
@@ -6405,7 +6477,7 @@
    ],
    "score": 0,
    "id": "fOTc3NC5odG1s",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Laapee 3-in-1 56\" Loveseat Boneless Convertible Sofa Bed $143.99",
@@ -6420,7 +6492,7 @@
    ],
    "score": 0,
    "id": "fMEhDWVZCNlQ1",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Zeromx Mini Watercolor Paint Set (24-Colors) $11.99",
@@ -6435,7 +6507,7 @@
    ],
    "score": 0,
    "id": "fMEdDNkI2MjMz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Clorox Bleach Free Disinfecting Wipes Cleaning Variety Pack (75-Count, 3-Pack) $10.43",
@@ -6451,7 +6523,7 @@
    ],
    "score": 0,
    "id": "fMDBIU0M5RjJD",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Livowalny 12\" Cordless Electric Snow Shovel Compatible with Milwaukee 18V $94.04",
@@ -6466,7 +6538,7 @@
    ],
    "score": 0,
    "id": "fMEgzUENYWTZH",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Tughlax 365nm UV Black Light Flashlight with LCD Digital Display $8",
@@ -6482,7 +6554,7 @@
    ],
    "score": 0,
    "id": "fMEg2Rk4xVkJK",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "iMATCHME 10 Adaptogens Blend Medium Roast Mushroom Coffee (50-Serving) $8.25",
@@ -6498,7 +6570,7 @@
    ],
    "score": 0,
    "id": "fMEdYWVI0SkpN",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Krniuc 55lbs Adjustable Pedal Resistance Band with Handle $6.48",
@@ -6513,7 +6585,7 @@
    ],
    "score": 0,
    "id": "fMEdITFBGSkMz",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Wolfbox MT500 Cordless 500 CFM Leaf Blower with 2x Batteries, Dual Charger $80",
@@ -6529,7 +6601,7 @@
    ],
    "score": 0,
    "id": "fMEgyWVZKVDU4",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "De'Longhi Nespresso Vertuo Pop Coffee & Espresso Maker with 19oz Water Tank $119.00",
@@ -6545,7 +6617,7 @@
    ],
    "score": 0,
    "id": "fzNjYzNTkzMzA",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "De'Longhi Rivelia Milk Frother Automatic Espresso Machine $999.99",
@@ -6560,7 +6632,7 @@
    ],
    "score": 0,
    "id": "fMEYxR01DUVBC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Coffee Gator Moka Pot 6-Cup Stovetop Espresso Maker with 2 Stainless-Steel Cups $17.99",
@@ -6575,7 +6647,7 @@
    ],
    "score": 0,
    "id": "fMDdEVzFKNUJW",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "MFish 140W 4-Port PD 3.1 GaN USB C Charger Block $35.99",
@@ -6590,7 +6662,7 @@
    ],
    "score": 0,
    "id": "fMEYyTU01WEZC",
-   "checked": "2026-12-25T00:17:56.059Z"
+   "checked": "2026-12-25T06:12:53.173Z"
   },
   {
    "title": "Dovoh K4-360G Green Beam 4D Self Leveling Laser Level $71.24",
@@ -6605,38 +6677,7 @@
    ],
    "score": 0,
    "id": "fMDlERzM4UlNI",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "SeekBox S3 Pro Android 4K Streaming Box for $159 + free shipping to the U.S.",
-   "price": 159,
-   "was": null,
-   "store": "SEEKBOX",
-   "url": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html",
-   "src": "DealNews",
-   "posted": "2026-12-22T05:01:00.000Z",
-   "cats": [
-    "home"
-   ],
-   "score": 0,
-   "id": "f1NjIxLmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z"
-  },
-  {
-   "title": "Snickers, Twix, Milky Way & 3 Musketeers Mini Chocolate Candy Variety Pack 70-Count for $9 + free shipping w/ Prime",
-   "price": 9.46,
-   "was": 9.96,
-   "store": "Amazon",
-   "url": "https://www.dealnews.com/s313/Amazon/22529289.html",
-   "src": "DealNews",
-   "posted": "2026-12-22T03:51:56.000Z",
-   "cats": [
-    "food"
-   ],
-   "score": 0,
-   "id": "f5Mjg5Lmh0bWw",
-   "checked": "2026-12-25T00:17:56.059Z",
-   "pct_off": 5
+   "checked": "2026-12-25T06:12:53.173Z"
   }
  ],
  "sources": [
@@ -6644,19 +6685,19 @@
    "src": "DealNews",
    "url": "https://www.dealnews.com/?rss=1&sort=time",
    "ok": true,
-   "kept": 33
+   "kept": 30
   },
   {
    "src": "DealNews",
    "url": "https://www.dealnews.com/?rss=1&sort=hotness",
    "ok": true,
-   "kept": 22
+   "kept": 21
   },
   {
    "src": "DealNews",
    "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
    "ok": true,
-   "kept": 26
+   "kept": 20
   },
   {
    "src": "DealNews",
@@ -6668,7 +6709,7 @@
    "src": "DealNews",
    "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
    "ok": true,
-   "kept": 38
+   "kept": 37
   },
   {
    "src": "DealNews",
@@ -6680,19 +6721,19 @@
    "src": "DealNews",
    "url": "https://www.dealnews.com/c238/Tools-Hardware/?rss=1",
    "ok": true,
-   "kept": 14
+   "kept": 17
   },
   {
    "src": "DealNews",
    "url": "https://www.dealnews.com/c220/Toys/?rss=1",
    "ok": true,
-   "kept": 3
+   "kept": 2
   },
   {
    "src": "TechBargains",
    "url": "https://www.techbargains.com/rss.xml",
    "ok": true,
-   "kept": 311
+   "kept": 313
   }
  ]
 }
