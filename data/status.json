@@ -1,13 +1,13 @@
 {
- "run_at": "2027-01-02T09:38:25.017Z",
+ "run_at": "2027-01-02T15:24:21.704Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2027-01-02T06:14:23.612Z",
+  "updated": "2027-01-02T15:22:36.811Z",
   "stores_ok": 9,
   "stores_total": 23,
-  "items": 118684,
-  "rows": 269299,
-  "multi_store_items": 40196,
+  "items": 118667,
+  "rows": 269250,
+  "multi_store_items": 40193,
   "reused_stores": 14,
   "name_matched_offers": 9240,
   "merge_only": false,
@@ -184,8 +184,8 @@
     "name": "Chestnut Supermarket",
     "city": "Williamsburg",
     "status": "ok",
-    "count": 8639,
-    "checked": "2027-01-02T06:14:22.635Z",
+    "count": 8590,
+    "checked": "2027-01-02T15:22:35.664Z",
     "stale": false
    },
    {
@@ -199,63 +199,63 @@
   ]
  },
  "deals": {
-  "updated": "2027-01-02T06:14:23.909Z",
+  "updated": "2027-01-02T15:22:37.258Z",
   "verified": 0,
-  "feed": 425,
+  "feed": 393,
   "sources": [
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=time",
     "ok": true,
-    "kept": 35
+    "kept": 29
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=hotness",
     "ok": true,
-    "kept": 15
+    "kept": 19
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
     "ok": true,
-    "kept": 29
+    "kept": 26
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c39/Computers/?rss=1",
     "ok": true,
-    "kept": 18
+    "kept": 19
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
     "ok": true,
-    "kept": 33
+    "kept": 29
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c206/Home-Garden/Kitchen/?rss=1",
     "ok": true,
-    "kept": 2
+    "kept": 1
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c238/Tools-Hardware/?rss=1",
     "ok": true,
-    "kept": 9
+    "kept": 8
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c220/Toys/?rss=1",
     "ok": true,
-    "kept": 3
+    "kept": 1
    },
    {
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 306
+    "kept": 293
    }
   ]
  },
