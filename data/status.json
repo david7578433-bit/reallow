@@ -1,8 +1,8 @@
 {
- "run_at": "2027-01-02T17:07:31.529Z",
+ "run_at": "2027-01-02T20:49:21.693Z",
  "schedule": "every 4 hours (00:17, 04:17, 08:17, 12:17, 16:17, 20:17 UTC) + manual",
  "groceries": {
-  "updated": "2027-01-02T15:22:36.811Z",
+  "updated": "2027-01-02T20:47:35.510Z",
   "stores_ok": 9,
   "stores_total": 23,
   "items": 118667,
@@ -185,7 +185,7 @@
     "city": "Williamsburg",
     "status": "ok",
     "count": 8590,
-    "checked": "2027-01-02T15:22:35.664Z",
+    "checked": "2027-01-02T20:47:34.132Z",
     "stale": false
    },
    {
@@ -199,9 +199,9 @@
   ]
  },
  "deals": {
-  "updated": "2027-01-02T15:22:37.258Z",
+  "updated": "2027-01-02T20:47:35.951Z",
   "verified": 0,
-  "feed": 393,
+  "feed": 336,
   "sources": [
    {
     "src": "DealNews",
@@ -213,37 +213,37 @@
     "src": "DealNews",
     "url": "https://www.dealnews.com/?rss=1&sort=hotness",
     "ok": true,
-    "kept": 19
+    "kept": 18
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
     "ok": true,
-    "kept": 26
+    "kept": 11
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c39/Computers/?rss=1",
     "ok": true,
-    "kept": 19
+    "kept": 17
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c196/Home-Garden/?rss=1",
     "ok": true,
-    "kept": 29
+    "kept": 26
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c206/Home-Garden/Kitchen/?rss=1",
     "ok": true,
-    "kept": 1
+    "kept": 2
    },
    {
     "src": "DealNews",
     "url": "https://www.dealnews.com/c238/Tools-Hardware/?rss=1",
     "ok": true,
-    "kept": 8
+    "kept": 5
    },
    {
     "src": "DealNews",
@@ -255,7 +255,7 @@
     "src": "TechBargains",
     "url": "https://www.techbargains.com/rss.xml",
     "ok": true,
-    "kept": 293
+    "kept": 261
    }
   ]
  },
